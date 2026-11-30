@@ -164,6 +164,7 @@ ENDING_ZONE_BITS: dict[int, int] = {
     consts.GOAL_DOOMSDAY: 1,
     consts.GOAL_KNUCKLES_SKY_SANCTUARY: 2,
 }
+ENDING_ZONE_ENABLED_OFFSET = 5
 
 # The level unlock bitmasks for Sonic, Tails, and Knuckles, 4 bytes each. Each
 # bit is a level in the save select screen's level list, corresponding to the
