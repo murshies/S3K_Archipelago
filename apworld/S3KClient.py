@@ -232,6 +232,7 @@ class S3KClient(BizHawkClient):
         }
         bits = 0
         for goal in goals:
+            bits |= 1 << (S3KMemory.ENDING_ZONE_BITS[goal] + S3KMemory.ENDING_ZONE_ENABLED_OFFSET)
             if all(GOAL_LOCATIONS[other] in checked for other in goals - {goal}):
                 bits |= 1 << S3KMemory.ENDING_ZONE_BITS[goal]
         current = (await bizhawk.read(ctx.bizhawk_ctx, [S3KMemory.ending_zones]))[0]
