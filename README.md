@@ -105,6 +105,7 @@ There are a few things that have been changed in the game:
 - Pressing B while paused will bring the player back to the beginning of the current zone.
 - Item boxes that are enabled as checks that have not been collected yet show up as a static monitor, and do not give the regular item on breaking it. If the level is reloaded after breaking it, it reverts back to its normal item.
 - When big ring checks are enabled, big rings will not respawn after collecting them, to help show that the location has already been checked. They also do not grant the player 50 rings.
+- Individual acts can be selected from the save select menu. On zones that have multiple acts to select, text is displayed at the bottom right of the screen to show which act is currently selected. Pressing the C button cycles through the acts. Note that act selection is disabled for Death Egg Zone if Death Egg Zone is set as one of the goal zones.
 
 ## Traps
 
