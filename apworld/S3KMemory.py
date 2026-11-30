@@ -128,9 +128,10 @@ ITEM_TYPE_FLAME_SHIELD: int = 3
 ITEM_TYPE_WATER_SHIELD: int = 4
 ITEM_TYPE_INVINCIBILITY: int = 5
 ITEM_TYPE_POWER_SNEAKERS: int = 6
-ITEM_TYPE_ROBOTNIK_TRAP: int = 7
-ITEM_TYPE_POISON_TRAP: int = 8
-ITEM_TYPE_DEATH_LINK: int = 9  # Kills the player, regardless of rings, shields, or invincibility
+ITEM_TYPE_1_UP: int = 7
+ITEM_TYPE_ROBOTNIK_TRAP: int = 8
+ITEM_TYPE_POISON_TRAP: int = 9
+ITEM_TYPE_DEATH_LINK: int = 99  # Kills the player, regardless of rings, shields, or invincibility
 
 JUNK_ITEM_TYPES: dict[str, int] = {
     'Super Ring': ITEM_TYPE_SUPER_RING,
@@ -139,6 +140,7 @@ JUNK_ITEM_TYPES: dict[str, int] = {
     'Water Shield': ITEM_TYPE_WATER_SHIELD,
     'Invincibility': ITEM_TYPE_INVINCIBILITY,
     'Power Sneakers': ITEM_TYPE_POWER_SNEAKERS,
+    '1 Up': ITEM_TYPE_1_UP,
     'Robotnik Trap': ITEM_TYPE_ROBOTNIK_TRAP,
     'Poison Trap': ITEM_TYPE_POISON_TRAP,
 }

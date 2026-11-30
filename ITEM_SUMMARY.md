@@ -33,6 +33,7 @@ each game in the generated world:
 - Invincibility
 - Power Sneakers
 - Super Ring
+- 1 Up
 
 # Traps
 
