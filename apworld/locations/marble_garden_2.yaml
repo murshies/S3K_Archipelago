@@ -231,8 +231,6 @@
   type: power_sneakers
   obj_id: 248
   requirements:
-    - character: Sonic
-    - character: Tails
     - character: Knuckles
   poptracker:
     x: 2932
