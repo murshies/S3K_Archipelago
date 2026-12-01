@@ -662,12 +662,21 @@ class S3KClient(BizHawkClient):
     def save_state(self, ctx: "BizHawkClientContext", rxd_items: list[items.Item]) -> SaveState:
         """Works out the emeralds and level unlocks from the items received."""
         checked = ctx.checked_locations | ctx.locations_checked
-        emeralds_rxd = len([
-            item for item in rxd_items
-            if items.ITEM_GROUP_CHAOS_EMERALD in item.groups
-        ])
-        if emeralds_rxd > consts.EMERALDS_FOR_SUPER_HUNT:
-            emeralds_rxd = consts.EMERALDS_FOR_SUPER_HUNT
+        if (
+                ctx.slot_data['chaos_emeralds_goal'] == consts.GOAL_NONE and
+                ctx.slot_data['super_emeralds_goal'] == consts.GOAL_NONE
+        ):
+            emeralds = len([
+                item for item in rxd_items
+                if item.name == consts.ITEM_PROGRESSIVE_SUPER_STATE
+            ]) * consts.EMERALDS_FOR_CHAOS_HUNT
+        else:
+            emeralds = len([
+                item for item in rxd_items
+                if item.name == consts.ITEM_CHAOS_EMERALD
+            ])
+        if emeralds > consts.EMERALDS_FOR_SUPER_HUNT:
+            emeralds = consts.EMERALDS_FOR_SUPER_HUNT
         loc_set = self.location_set(ctx)
         big_rings_checked = len(loc_set.filter_locations(
             lambda p, ts: (
@@ -675,9 +684,9 @@ class S3KClient(BizHawkClient):
                 p.location_id in checked
             )
         ))
-        zones_to_chars = self.zones_to_chars(ctx, rxd_items, big_rings_checked, emeralds_rxd)
+        zones_to_chars = self.zones_to_chars(ctx, rxd_items, big_rings_checked, emeralds)
         return SaveState(
-            emeralds=emeralds_rxd,
+            emeralds=emeralds,
             level_bitmasks=S3KMemory.level_bitmasks(zones_to_chars),
         )
 

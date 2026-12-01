@@ -6,6 +6,9 @@ import importlib.resources
 import typing
 import yaml
 
+ITEM_CHAOS_EMERALD = 'Chaos Emerald'
+ITEM_PROGRESSIVE_SUPER_STATE = 'Progressive Super State'
+
 ITEM_GROUP_CHAOS_EMERALD = 'ChaosEmerald'
 ITEM_GROUP_CHARACTER = 'Character'
 ITEM_GROUP_GOAL = 'Goal'

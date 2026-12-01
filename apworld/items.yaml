@@ -11,6 +11,9 @@
     - Goal
     - Multigoal
   progression: true
+- name: Progressive Super State
+  groups: []
+  progression: false
 - name: Sonic
   groups:
     - Character

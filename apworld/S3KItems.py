@@ -85,10 +85,12 @@ def create_items(
     for i in range(0, num_chaos_emeralds):
         itempool.append(world.create_item(consts.ITEM_CHAOS_EMERALD))
     num_filler_items -= num_chaos_emeralds
-    # Otherwise, chaos emeralds will be rewarded by beating special stages, but
-    # will not be the check for those locations. This incentivizes players to
-    # do the special stages to get checks, while still keeping chaos emerald
-    # gathering the same as the base game.
+    if num_chaos_emeralds == 0:
+        # No emerald goals enabled. Instead, add two "Progressive Super State"
+        # items to the item pool.
+        itempool.append(world.create_item(consts.ITEM_PROGRESSIVE_SUPER_STATE))
+        itempool.append(world.create_item(consts.ITEM_PROGRESSIVE_SUPER_STATE))
+        num_filler_items -= 2
 
     # Add the zone/character items based on the player's
     # settings. `filter_items` has already taken care of putting the correct
@@ -132,13 +134,6 @@ def create_items(
     if s3k_starting_zone_item is not None:
         world.push_precollected(s3k_starting_zone_item)
 
-    if num_chaos_emeralds == 0:
-        # No emerald hunts enabled, just give the player all the emeralds at
-        # the start.
-        for _ in range(consts.EMERALDS_FOR_SUPER_HUNT):
-            emerald_item = world.create_item(consts.ITEM_CHAOS_EMERALD)
-            world.push_precollected(emerald_item)
-
     return starting_zone
 
 
@@ -173,13 +168,22 @@ def filter_items(world: World, item_set: items.ItemSet) -> items.ItemSet:
     assert len(matching) == 1
     item_code_set.add(matching[0].code)
 
-    # Always add emeralds to the item pool - either the player will find them
-    # in an emerald hunt, or they will be given automatically at the start when
-    # no hunt is enabled.
-    matching = item_set.filter_items(
-        lambda item: items.ITEM_GROUP_CHAOS_EMERALD in item.groups
+    # Add either emeralds to the pool if one of the emerald hunt goals is
+    # enabled, or add progressive super state items.
+    emeralds_goal_enabled = (
+        world.options.chaos_emeralds_goal.value != consts.GOAL_NONE or
+        world.options.super_emeralds_goal.value != consts.GOAL_NONE
     )
-    item_code_set.update(item.code for item in matching)
+    if emeralds_goal_enabled:
+        matching = item_set.filter_items(
+            lambda item: item.name == consts.ITEM_CHAOS_EMERALD
+        )
+        item_code_set.update(item.code for item in matching)
+    else:
+        matching = item_set.filter_items(
+            lambda item: item.name == consts.ITEM_PROGRESSIVE_SUPER_STATE
+        )
+        item_code_set.update(item.code for item in matching)
 
     # All zones have one "complete" location per act, meaning every zone will
     # have at least one enabled location regardless of what settings the player

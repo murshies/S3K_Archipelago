@@ -91,7 +91,7 @@ local function big_rings_to_check()
 end
 
 local function chaos_emeralds()
-   return count("chaos_emerald")
+   return count("chaos_emerald") + (count("progressive_super_state") * 7)
 end
 
 local function hyper_state_available()
