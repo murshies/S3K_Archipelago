@@ -38,6 +38,13 @@
         "max_quantity": 3
     },
     {
+        "name": "Progressive Super State",
+        "type": "consumable",
+        "img": "images/items/master_emerald.png",
+        "codes": "progressive_super_state",
+        "max_quantity": 2
+    },
+    {
         "name": "Big Rings Checked",
         "type": "consumable",
         "img": "images/locations/big_ring.png",
