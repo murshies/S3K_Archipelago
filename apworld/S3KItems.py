@@ -87,10 +87,13 @@ def create_items(
     num_filler_items -= num_chaos_emeralds
     if num_chaos_emeralds == 0:
         # No emerald goals enabled. Instead, add two "Progressive Super State"
-        # items to the item pool.
-        itempool.append(world.create_item(consts.ITEM_PROGRESSIVE_SUPER_STATE))
-        itempool.append(world.create_item(consts.ITEM_PROGRESSIVE_SUPER_STATE))
-        num_filler_items -= 2
+        # items to the item pool per character.
+        super_state_items = item_set.filter_items(
+            lambda item: items.ITEM_GROUP_SUPER_STATE in item.groups)
+        for item in super_state_items:
+            itempool.append(world.create_item(item.name))
+            itempool.append(world.create_item(item.name))
+            num_filler_items -= 2
 
     # Add the zone/character items based on the player's
     # settings. `filter_items` has already taken care of putting the correct
@@ -176,13 +179,11 @@ def filter_items(world: World, item_set: items.ItemSet) -> items.ItemSet:
     )
     if emeralds_goal_enabled:
         matching = item_set.filter_items(
-            lambda item: item.name == consts.ITEM_CHAOS_EMERALD
-        )
+            lambda item: items.ITEM_GROUP_CHAOS_EMERALD in item.groups)
         item_code_set.update(item.code for item in matching)
     else:
         matching = item_set.filter_items(
-            lambda item: item.name == consts.ITEM_PROGRESSIVE_SUPER_STATE
-        )
+            lambda item: items.ITEM_GROUP_SUPER_STATE in item.groups)
         item_code_set.update(item.code for item in matching)
 
     # All zones have one "complete" location per act, meaning every zone will

@@ -38,10 +38,24 @@
         "max_quantity": 3
     },
     {
-        "name": "Progressive Super State",
+        "name": "Progressive Super State - Sonic",
         "type": "consumable",
-        "img": "images/items/master_emerald.png",
-        "codes": "progressive_super_state",
+        "img": "images/items/super_state.png",
+        "codes": "progressive_super_state_sonic",
+        "max_quantity": 2
+    },
+    {
+        "name": "Progressive Super State - Tails",
+        "type": "consumable",
+        "img": "images/items/super_state.png",
+        "codes": "progressive_super_state_tails",
+        "max_quantity": 2
+    },
+    {
+        "name": "Progressive Super State - Knuckles",
+        "type": "consumable",
+        "img": "images/items/super_state.png",
+        "codes": "progressive_super_state_knuckles",
         "max_quantity": 2
     },
     {

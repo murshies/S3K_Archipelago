@@ -11,9 +11,21 @@
     - Goal
     - Multigoal
   progression: true
-- name: Progressive Super State
-  groups: []
-  progression: false
+- name: Progressive Super State - Sonic
+  groups:
+    - SuperState
+    - Sonic
+  progression: true
+- name: Progressive Super State - Tails
+  groups:
+    - SuperState
+    - Tails
+  progression: true
+- name: Progressive Super State - Knuckles
+  groups:
+    - SuperState
+    - Knuckles
+  progression: true
 - name: Sonic
   groups:
     - Character

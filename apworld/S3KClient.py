@@ -32,7 +32,7 @@ GOAL_LOCATIONS: dict[int, str] = {
 @dataclass(frozen=True)
 class SaveState:
     """The save data that the received items should result in."""
-    emeralds: int
+    emeralds: dict[str, int]
     level_bitmasks: tuple[int, ...]
 
     @property
@@ -536,7 +536,7 @@ class S3KClient(BizHawkClient):
         save_files = [
             S3KMemory.SaveFile(
                 character=character,
-                emeralds=save_state.emeralds,
+                emeralds=save_state.emeralds[S3KMemory.SAVE_FILE_CHAR_TO_NAME[character]],
                 lives=3,
                 continues=0,
             )
@@ -666,17 +666,25 @@ class S3KClient(BizHawkClient):
                 ctx.slot_data['chaos_emeralds_goal'] == consts.GOAL_NONE and
                 ctx.slot_data['super_emeralds_goal'] == consts.GOAL_NONE
         ):
-            emeralds = len([
-                item for item in rxd_items
-                if item.name == consts.ITEM_PROGRESSIVE_SUPER_STATE
-            ]) * consts.EMERALDS_FOR_CHAOS_HUNT
+            emeralds = {}
+            for char in consts.CHARACTERS:
+                super_state_item_name = f'{consts.ITEM_PROGRESSIVE_SUPER_STATE} - {char}'
+                emeralds[char] = len([
+                    item for item in rxd_items
+                    if item.name == super_state_item_name
+                ]) * consts.EMERALDS_FOR_CHAOS_HUNT
+                if emeralds[char] > consts.EMERALDS_FOR_SUPER_HUNT:
+                    emeralds[char] = consts.EMERALDS_FOR_SUPER_HUNT
         else:
-            emeralds = len([
+            emeralds_found = len([
                 item for item in rxd_items
                 if item.name == consts.ITEM_CHAOS_EMERALD
             ])
-        if emeralds > consts.EMERALDS_FOR_SUPER_HUNT:
-            emeralds = consts.EMERALDS_FOR_SUPER_HUNT
+            if emeralds_found > consts.EMERALDS_FOR_SUPER_HUNT:
+                emeralds_found = consts.EMERALDS_FOR_SUPER_HUNT
+            emeralds = {}
+            for char in consts.CHARACTERS:
+                emeralds[char] = emeralds_found
         loc_set = self.location_set(ctx)
         big_rings_checked = len(loc_set.filter_locations(
             lambda p, ts: (
@@ -684,7 +692,11 @@ class S3KClient(BizHawkClient):
                 p.location_id in checked
             )
         ))
-        zones_to_chars = self.zones_to_chars(ctx, rxd_items, big_rings_checked, emeralds)
+        # Assuming Sonic is ok here, because the emeralds count is only used
+        # downstream for emerald hunt stage unlock checks, and with any emerald
+        # hunt goal enabled, the emeralds for all characters stay in sync.
+        zones_to_chars = self.zones_to_chars(
+            ctx, rxd_items, big_rings_checked, emeralds[consts.CHARACTER_SONIC])
         return SaveState(
             emeralds=emeralds,
             level_bitmasks=S3KMemory.level_bitmasks(zones_to_chars),
@@ -707,9 +719,10 @@ class S3KClient(BizHawkClient):
                            list(save_state.level_unlock_bytes),
                            S3KMemory.level_unlocks.location))
 
-        game_state = S3KMemory.save_game_state(save_state.emeralds)
-        emerald_bytes = S3KMemory.save_emerald_bitmask(save_state.emeralds).to_bytes(2, "big")
-        for idx in range(len(consts.CHARACTERS)):
+        for idx, char in enumerate(consts.CHARACTERS):
+            game_state = S3KMemory.save_game_state(save_state.emeralds[char])
+            emerald_bytes = S3KMemory.save_emerald_bitmask(
+                save_state.emeralds[char]).to_bytes(2, "big")
             base = idx * S3KMemory.SAVE_FILE_SIZE
             state_offset = base + S3KMemory.SAVE_FILE_GAME_STATE_OFFSET
             emerald_offset = base + S3KMemory.SAVE_FILE_EMERALDS_OFFSET
@@ -725,7 +738,7 @@ class S3KClient(BizHawkClient):
             return
 
         if any(write[0] != S3KMemory.level_unlocks.address for write in writes):
-            logger.debug(f"Updating save files to {save_state.emeralds} emeralds")
+            logger.debug(f"Updating save file emeralds: {save_state.emeralds}")
         writes.append((S3KMemory.save_flag.address, [1, 0], S3KMemory.save_flag.location))
         # Only write if nothing changed since the data was read
         await bizhawk.guarded_write(ctx.bizhawk_ctx, writes, [

@@ -288,6 +288,13 @@ class SaveFileCharacter(Enum):
     KNUCKLES = 0x30
 
 
+SAVE_FILE_CHAR_TO_NAME = {
+    SaveFileCharacter.SONIC: consts.CHARACTER_SONIC,
+    SaveFileCharacter.TAILS: consts.CHARACTER_TAILS,
+    SaveFileCharacter.KNUCKLES: consts.CHARACTER_KNUCKLES,
+}
+
+
 class EmeraldState(Enum):
     NOT_FOUND = 1
     CHAOS = 2

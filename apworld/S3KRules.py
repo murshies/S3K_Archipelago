@@ -67,6 +67,7 @@ def loc_requirement_to_rule(
         else:
             # Otherwise, the the player has "Progressive Super State" items to
             # collect.
+            super_state_item = f'{consts.ITEM_PROGRESSIVE_SUPER_STATE} - {req.character}'
             if req.character == consts.CHARACTER_TAILS:
                 # Tails needs super emeralds to go super at all.
                 super_states_required = 2
@@ -75,7 +76,7 @@ def loc_requirement_to_rule(
             else:  # hyper state
                 super_states_required = 2
             reqs.append(lambda state: state.has(
-                consts.ITEM_PROGRESSIVE_SUPER_STATE, player, super_states_required))
+                super_state_item, player, super_states_required))
 
     return lambda state: all(req(state) for req in reqs)
 

@@ -275,6 +275,7 @@
   obj_id: 361
   requirements:
     - character: Sonic
+      super_state: hyper
   poptracker:
     x: 2345
     y: 341
@@ -285,6 +286,7 @@
   obj_id: 368
   requirements:
     - character: Sonic
+      super_state: hyper
   poptracker:
     x: 2352
     y: 341
@@ -295,6 +297,7 @@
   obj_id: 371
   requirements:
     - character: Sonic
+      super_state: hyper
   poptracker:
     x: 2359
     y: 341
