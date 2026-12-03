@@ -1,6 +1,7 @@
 from dataclasses import dataclass
 import logging
 import time
+import traceback
 import typing
 
 from NetUtils import ClientStatus
@@ -137,6 +138,7 @@ class S3KClient(BizHawkClient):
             await self.tick(ctx)
         except Exception as e:
             logger.error(f"Exception while processing game state: {e}")
+            logger.debug(traceback.format_exc())
 
     def from_arch_rxd_items(self, ctx: "BizHawkClientContext") -> list[items.Item]:
         """
