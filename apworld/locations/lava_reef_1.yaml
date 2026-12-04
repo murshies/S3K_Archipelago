@@ -37,11 +37,6 @@
   type: big_ring
   obj_id: 335
   requirements:
-    - character: Sonic
-      super_state: hyper
-      # This is a VERY tight jump, but Hyper Sonic can reach this on his own
-      # with his double jump.
-      difficulty: hard
     - character: Tails
   poptracker:
     x: 1680
