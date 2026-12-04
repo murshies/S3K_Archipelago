@@ -53,6 +53,7 @@
       super_state: hyper
     - character: Tails
     - character: Knuckles
+      difficulty: hard
   poptracker:
     x: 2390
     y: 67
