@@ -21,7 +21,10 @@
                                 "chaos_emerald",
                                 "master_emerald",
                                 "master_emerald_shard",
-                                "big_rings_checked"
+                                "big_rings_checked",
+                                "progressive_super_state_sonic",
+                                "progressive_super_state_tails",
+                                "progressive_super_state_knuckles"
                             ]
                         ]
                     },
@@ -77,6 +80,23 @@
                                                         "master_emerald",
                                                         "master_emerald_shard",
                                                         "big_rings_checked"
+                                                    ]
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "type": "group",
+                                            "header": "Super State Unlocks",
+                                            "content": {
+                                                "type": "itemgrid",
+                                                "item_margin": "2,2",
+                                                "item_size": 48,
+                                                "h_alignment": "left",
+                                                "rows": [
+                                                    [
+                                                        "progressive_super_state_sonic",
+                                                        "progressive_super_state_tails",
+                                                        "progressive_super_state_knuckles"
                                                     ]
                                                 ]
                                             }

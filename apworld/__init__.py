@@ -199,12 +199,12 @@ class S3KWorld(World):
         settings.
 
         Without any chaos/super emerald hunt goals, the emeralds will be given
-        to the player automatically. With emerald hunt goals enabled, super
-        emeralds will only be available when super emerald hunt is
-        enabled. Therefore, enabling chaos emerald hunt without super emerald
-        hunt makes hyper state unobtainable. There are a few locations which
-        only Hyper Sonic can reach, so the absence of Hyper Sonic removes those
-        locations from the pool.
+        to the player by finding two "Progressive Super State" items. With
+        emerald hunt goals enabled, super emeralds will only be available when
+        super emerald hunt is enabled. Therefore, enabling chaos emerald hunt
+        without super emerald hunt makes hyper state unobtainable. There are a
+        few locations which only Hyper Sonic can reach, so the absence of Hyper
+        Sonic removes those locations from the pool.
         """
         chaos_emeralds_goal_enabled = self.options.chaos_emeralds_goal.value != consts.GOAL_NONE
         super_emeralds_goal_enabled = self.options.super_emeralds_goal.value != consts.GOAL_NONE

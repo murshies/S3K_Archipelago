@@ -90,8 +90,8 @@ local function big_rings_to_check()
    return count("setting_big_rings_to_check")
 end
 
-local function chaos_emeralds()
-   return count("chaos_emerald")
+local function chaos_emeralds(char)
+   return count("chaos_emerald") + (count("progressive_super_state_"..string.lower(char)) * EMERALDS_FOR_CHAOS_HUNT)
 end
 
 local function hyper_state_available()
@@ -154,9 +154,11 @@ local function can_enter_zone(zone)
    if goal_applicable(big_rings_goal(), zone) then
       return can_check_required_num_big_rings()
    elseif goal_applicable(chaos_emeralds_goal(), zone) then
-      return chaos_emeralds() >= EMERALDS_FOR_CHAOS_HUNT
+      -- Assuming Sonic here (and below) is ok because emerald hunt goals mean
+      -- that emeralds are in sync across all characters.
+      return chaos_emeralds("Sonic") >= EMERALDS_FOR_CHAOS_HUNT
    elseif goal_applicable(super_emeralds_goal(), zone) then
-      return chaos_emeralds() >= EMERALDS_FOR_SUPER_HUNT
+      return chaos_emeralds("Sonic") >= EMERALDS_FOR_SUPER_HUNT
    end
    local mode = zone_unlocks()
    if mode == ZONE_UNLOCKS_ZONES_ONLY then
@@ -194,18 +196,16 @@ local function requirement_met(loc, req)
       end
    end
 
-   if req.super_state ~= nil and (chaos_emeralds_goal() ~= GOAL_NONE or super_emeralds_goal() ~= GOAL_NONE) then
+   if req.super_state ~= nil then
       local needed = EMERALDS_FOR_CHAOS_HUNT
-      if req.super_state ~= "super" or req.char == "Tails" then
+      if req.super_state == "hyper" or req.char == "Tails" then
          needed = EMERALDS_FOR_SUPER_HUNT
       end
-      if needed == EMERALDS_FOR_SUPER_HUNT and not hyper_state_available() then
-         return false
-      end
-      if chaos_emeralds() < needed then
+      if chaos_emeralds(req.char) < needed then
          return false
       end
    end
+   
    return true
 end
 

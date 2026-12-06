@@ -42,28 +42,41 @@ def loc_requirement_to_rule(
             if loc.zone == consts.ZONE_KNUCKLES_SKY_SANCTUARY else loc.zone)
         reqs.append(lambda state, zone_item=zone_item: state.has(zone_item, player))
 
-    if req.super_state is not None and (
+    if req.super_state is not None:
+        emeralds_goal_enabled = (
             world.options.chaos_emeralds_goal.value != consts.GOAL_NONE or
             world.options.super_emeralds_goal.value != consts.GOAL_NONE
-    ):
-        if req.super_state == consts.SUPER_STATE_SUPER:
-            emerald_count = consts.EMERALDS_FOR_CHAOS_HUNT
+        )
+
+        if emeralds_goal_enabled:
+            # There are emerald items to collect.
             if req.character == consts.CHARACTER_TAILS:
-                # Unlock Sonic and Knuckles, who get their super forms after
-                # collection the chaos emeralds, Tails only gets his super form
-                # after collecting the super emeralds.
+                # Tails needs super emeralds to go super at all.
                 emerald_count = consts.EMERALDS_FOR_SUPER_HUNT
-        else:  # hyper state
-            # Hyper Tails does not exist, so there *should* not be a
-            # requirement with this definition, but if there is, treat it like
-            # Hyper Sonic/Knuckles & Super Tails.
-            emerald_count = consts.EMERALDS_FOR_SUPER_HUNT
-        if emerald_count == consts.EMERALDS_FOR_SUPER_HUNT and not world.hyper_state_available():
-            # Super emeralds are required for this rule, but do not exist given
-            # the player's settings.
-            return lambda state: False
+            elif req.super_state == consts.SUPER_STATE_SUPER:
+                emerald_count = consts.EMERALDS_FOR_CHAOS_HUNT
+            else:  # hyper state
+                emerald_count = consts.EMERALDS_FOR_SUPER_HUNT
+            if emerald_count == consts.EMERALDS_FOR_SUPER_HUNT and not world.hyper_state_available():
+                # Super emeralds are required for this rule, but do not exist given
+                # the player's settings.
+                return lambda state: False
+            else:
+                reqs.append(lambda state: state.has(
+                    consts.ITEM_CHAOS_EMERALD, player, emerald_count))
         else:
-            reqs.append(lambda state: state.has('Chaos Emerald', player, emerald_count))
+            # Otherwise, the the player has "Progressive Super State" items to
+            # collect.
+            super_state_item = f'{consts.ITEM_PROGRESSIVE_SUPER_STATE} - {req.character}'
+            if req.character == consts.CHARACTER_TAILS:
+                # Tails needs super emeralds to go super at all.
+                super_states_required = 2
+            elif req.super_state == consts.SUPER_STATE_SUPER:
+                super_states_required = 1
+            else:  # hyper state
+                super_states_required = 2
+            reqs.append(lambda state: state.has(
+                super_state_item, player, super_states_required))
 
     return lambda state: all(req(state) for req in reqs)
 
