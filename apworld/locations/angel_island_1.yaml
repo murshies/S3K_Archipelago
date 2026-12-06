@@ -181,6 +181,8 @@
     - character: Sonic
       super_state: hyper
     - character: Tails
+    - character: Knuckles
+      difficulty: hard
   poptracker:
     x: 2116
     y: 90
@@ -226,6 +228,9 @@
   requirements:
     - character: Sonic
     - character: Tails
+    - character: Knuckles
+      super_state: super
+      difficulty: hard
   poptracker:
     x: 2676
     y: 202
