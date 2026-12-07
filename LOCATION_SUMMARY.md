@@ -8,9 +8,9 @@
 |Super Ring (10 rings)|247|
 |Lightning Shield|59|
 |Flame Shield|47|
-|Water Shield|38|
-|All Shields|144|
-|Invincibility|45|
+|Water Shield|37|
+|All Shields|143|
+|Invincibility|46|
 |Robotnik Item Box|7|
 |Power Sneakers|10|
 |Total Item Boxes|501|
@@ -39,9 +39,9 @@
 |Hydrocity|1 UP|7|
 |Hydrocity|Super Ring (10 rings)|21|
 |Hydrocity|Lightning Shield|2|
-|Hydrocity|Water Shield|7|
-|Hydrocity|All Shields|9|
-|Hydrocity|Invincibility|4|
+|Hydrocity|Water Shield|6|
+|Hydrocity|All Shields|8|
+|Hydrocity|Invincibility|5|
 |Hydrocity|Robotnik Item Box|1|
 |Hydrocity|Total Item Boxes|42|
 |Hydrocity|Total|50|

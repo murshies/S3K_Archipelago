@@ -208,7 +208,7 @@
 - name: Item Box 15
   zone: Hydrocity
   act: 2
-  type: water_shield
+  type: invincibility
   obj_id: 374
   requirements:
     - character: Sonic
