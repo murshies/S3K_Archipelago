@@ -214,6 +214,11 @@
     - character: Sonic
       super_state: hyper
     - character: Tails
+    # You can reach this one by gliding from the top of the slide that would
+    # normally launch you up towards this item box. You can also glide from the
+    # slide right above it, the one which has the trail of rings going
+    # downwards.
+    - character: Knuckles
   poptracker:
     x: 3256
     y: 117
