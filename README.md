@@ -25,7 +25,7 @@ There are three main goals that can be enabled:
 2. Chaos Emerald Hunt: Find 7 chaos emeralds
 3. Super Emerald Hunt: Find all 14 emeralds
 
-To avoid issues with potentially finding a super emerald before the same color chaos emerald, all emeralds are generic "Chaos Emerald" items. This means that doing the Chaos Emerald Hunt goal will add 7 emerald items to the item pool, and the Super Emerald goal will add 14 emerald items to the item pool. If neither emerald hunt goal is enable, no emeralds are added to the item pool. Instead, all super emeralds are given at the start, allowing for the use of super/hyper forms immediately.
+To avoid issues with potentially finding a super emerald before the same color chaos emerald, all emeralds are generic "Chaos Emerald" items. This means that doing the Chaos Emerald Hunt goal will add 7 emerald items to the item pool, and the Super Emerald goal will add 14 emerald items to the item pool. If neither emerald hunt goal is enable, two "Progressive Super State" items per character are added to the item pool instead of the emeralds. Each super state item found gives that character the next set of emeralds.
 
 The game is not limited to one goal at a time - you can enable 1, 2, or 3 at a time and work towards multiple goals at once. Each goal unlocks a different stage, and beating that stage completes the goal:
 
