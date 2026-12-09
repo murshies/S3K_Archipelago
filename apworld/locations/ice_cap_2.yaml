@@ -104,7 +104,6 @@
   type: 1_up
   obj_id: 279
   requirements:
-    - character: Sonic
     - character: Tails
     - character: Knuckles
   poptracker:
