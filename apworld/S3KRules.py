@@ -2,7 +2,7 @@ from BaseClasses import MultiWorld
 from worlds.AutoWorld import World
 from worlds.generic.Rules import add_rule, CollectionRule
 
-from . import consts, locations
+from . import consts, locations, S3KOptions
 
 
 def loc_requirement_to_rule(
@@ -19,7 +19,7 @@ def loc_requirement_to_rule(
     relationship, i.e. a player must meet all of the requirements of a
     LocationRequirement in order to check the associated Location.
     """
-    if world.options.logic_difficulty.value == consts.LOGIC_NORMAL and \
+    if world.options.logic_difficulty.value == S3KOptions.LogicDifficulty.option_standard and \
        req.difficulty == consts.LOGIC_HARD:
         # If the requirement is too hard for the player's settings, consider it
         # unachievable without considering any of its other attributes.
