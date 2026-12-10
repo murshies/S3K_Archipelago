@@ -39,6 +39,7 @@
   requirements:
     - character: Sonic
     - character: Tails
+    - character: Knuckles # Can reach this using the spinning top below this area
   poptracker:
     x: 848
     y: 484
@@ -177,8 +178,9 @@
   type: 1_up
   obj_id: 62
   requirements:
-    - character: Sonic # Can get as base Sonic with lightning shield, or as Super Sonic
+    - character: Sonic # Can get as base Sonic with lightning shield, or as Super Sonic, or using the spinning top below this area.
     - character: Tails
+    - character: Knuckles # Can reach this using the spinning top below this area
   poptracker:
     x: 732
     y: 487

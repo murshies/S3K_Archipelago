@@ -5,12 +5,12 @@
 |Big Ring|77|
 |Boss|27|
 |1 UP|49|
-|Super Ring (10 rings)|246|
+|Super Ring (10 rings)|245|
 |Lightning Shield|59|
 |Flame Shield|47|
 |Water Shield|37|
 |All Shields|143|
-|Invincibility|46|
+|Invincibility|47|
 |Robotnik Item Box|7|
 |Power Sneakers|10|
 |Total Item Boxes|501|
@@ -37,11 +37,11 @@
 |Hydrocity Zone|Big Ring|4|
 |Hydrocity Zone|Boss|2|
 |Hydrocity Zone|1 UP|7|
-|Hydrocity Zone|Super Ring (10 rings)|21|
+|Hydrocity Zone|Super Ring (10 rings)|20|
 |Hydrocity Zone|Lightning Shield|2|
 |Hydrocity Zone|Water Shield|6|
 |Hydrocity Zone|All Shields|8|
-|Hydrocity Zone|Invincibility|5|
+|Hydrocity Zone|Invincibility|6|
 |Hydrocity Zone|Robotnik Item Box|1|
 |Hydrocity Zone|Total Item Boxes|42|
 |Hydrocity Zone|Total|50|
