@@ -4,8 +4,8 @@
 |Act Complete|27|
 |Big Ring|77|
 |Boss|27|
-|1 UP|48|
-|Super Ring (10 rings)|247|
+|1 UP|49|
+|Super Ring (10 rings)|246|
 |Lightning Shield|59|
 |Flame Shield|47|
 |Water Shield|37|
@@ -48,8 +48,8 @@
 |Marble Garden Zone|Act Complete|2|
 |Marble Garden Zone|Big Ring|11|
 |Marble Garden Zone|Boss|2|
-|Marble Garden Zone|1 UP|4|
-|Marble Garden Zone|Super Ring (10 rings)|22|
+|Marble Garden Zone|1 UP|5|
+|Marble Garden Zone|Super Ring (10 rings)|21|
 |Marble Garden Zone|Lightning Shield|10|
 |Marble Garden Zone|Flame Shield|6|
 |Marble Garden Zone|Water Shield|2|

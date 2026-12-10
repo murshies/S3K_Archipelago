@@ -174,7 +174,7 @@
 - name: Item Box 6
   zone: Marble Garden Zone
   act: 1
-  type: super_ring
+  type: 1_up
   obj_id: 62
   requirements:
     - character: Sonic # Can get as base Sonic with lightning shield, or as Super Sonic
