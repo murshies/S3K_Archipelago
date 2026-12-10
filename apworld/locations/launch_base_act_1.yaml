@@ -1,5 +1,5 @@
 - name: Complete
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: complete
   obj_id: 0x8000
@@ -8,7 +8,7 @@
     - character: Tails
     - character: Knuckles
 - name: Big Ring 1
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: big_ring
   obj_id: 0
@@ -20,7 +20,7 @@
     x: 176
     y: 453
 - name: Big Ring 2
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: big_ring
   obj_id: 18
@@ -34,7 +34,7 @@
     x: 560
     y: 69
 - name: Big Ring 3
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: big_ring
   obj_id: 195
@@ -46,7 +46,7 @@
     x: 2288
     y: 516
 - name: Miniboss
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: miniboss
   obj_id: 0x8001
@@ -55,7 +55,7 @@
     - character: Tails
     - character: Knuckles
 - name: Item Box 1
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 2
@@ -67,7 +67,7 @@
     x: 276
     y: 373
 - name: Item Box 2
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: flame_shield
   obj_id: 33
@@ -79,7 +79,7 @@
     x: 720
     y: 421
 - name: Item Box 3
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 64
@@ -91,7 +91,7 @@
     x: 1140
     y: 253
 - name: Item Box 4
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 71
@@ -103,7 +103,7 @@
     x: 1148
     y: 253
 - name: Item Box 5
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 75
@@ -122,7 +122,7 @@
     x: 1164
     y: 165
 - name: Item Box 6
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: invincibility
   obj_id: 77
@@ -135,7 +135,7 @@
     x: 1172
     y: 165
 - name: Item Box 7
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: invincibility
   obj_id: 112
@@ -147,7 +147,7 @@
     x: 1438
     y: 229
 - name: Item Box 8
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: invincibility
   obj_id: 126
@@ -160,7 +160,7 @@
     x: 1600
     y: 37
 - name: Item Box 9
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 196
@@ -172,7 +172,7 @@
     x: 2292
     y: 149
 - name: Item Box 10
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: water_shield
   obj_id: 199
@@ -184,7 +184,7 @@
     x: 2300
     y: 149
 - name: Item Box 11
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 202
@@ -196,7 +196,7 @@
     x: 2308
     y: 149
 - name: Item Box 12
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 159
@@ -208,7 +208,7 @@
     x: 1887
     y: 353
 - name: Item Box 13
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: power_sneakers
   obj_id: 113
@@ -220,7 +220,7 @@
     x: 1436
     y: 341
 - name: Item Box 14
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 278
@@ -232,7 +232,7 @@
     x: 2748
     y: 438
 - name: Item Box 15
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 280
@@ -244,7 +244,7 @@
     x: 2756
     y: 438
 - name: Item Box 16
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: lightning_shield
   obj_id: 215
@@ -256,7 +256,7 @@
     x: 2404
     y: 349
 - name: Item Box 17
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 218
@@ -268,7 +268,7 @@
     x: 2420
     y: 62
 - name: Item Box 18
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: flame_shield
   obj_id: 216
@@ -280,7 +280,7 @@
     x: 2412
     y: 61
 - name: Item Box 19
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: water_shield
   obj_id: 384
@@ -292,7 +292,7 @@
     x: 3444
     y: 136
 - name: Item Box 20
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: lightning_shield
   obj_id: 385
@@ -304,7 +304,7 @@
     x: 3454
     y: 136
 - name: Item Box 21
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 287
@@ -316,7 +316,7 @@
     x: 2816
     y: 277
 - name: Item Box 22
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 286
@@ -328,7 +328,7 @@
     x: 2808
     y: 277
 - name: Item Box 23
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: lightning_shield
   obj_id: 284
@@ -340,7 +340,7 @@
     x: 2800
     y: 277
 - name: Item Box 24
-  zone: Launch Base
+  zone: Launch Base Zone
   act: 1
   type: super_ring
   obj_id: 337

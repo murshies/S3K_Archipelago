@@ -1,5 +1,5 @@
 - name: Complete
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: complete
   obj_id: 0x8000
@@ -8,7 +8,7 @@
     - character: Tails
     - character: Knuckles
 - name: Big Ring 1
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: big_ring
   obj_id: 93
@@ -19,7 +19,7 @@
     x: 816
     y: 71
 - name: Big Ring 2
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: big_ring
   obj_id: 104
@@ -30,7 +30,7 @@
     x: 880
     y: 519
 - name: Big Ring 3
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: big_ring
   obj_id: 262
@@ -41,7 +41,7 @@
     x: 1744
     y: 231
 - name: Big Ring 4
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: big_ring
   obj_id: 345
@@ -52,7 +52,7 @@
     x: 2288
     y: 134
 - name: Big Ring 5
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: big_ring
   obj_id: 470
@@ -63,7 +63,7 @@
     x: 2928
     y: 392
 - name: Big Ring 6
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: big_ring
   obj_id: 475
@@ -73,7 +73,7 @@
     x: 2992
     y: 680
 - name: Miniboss
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: miniboss
   obj_id: 0x8001
@@ -82,7 +82,7 @@
     - character: Tails
     - character: Knuckles
 - name: Item Box 1
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 13
@@ -93,7 +93,7 @@
     x: 208
     y: 397
 - name: Item Box 2
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 74
@@ -104,7 +104,7 @@
     x: 696
     y: 356
 - name: Item Box 3
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 79
@@ -115,7 +115,7 @@
     x: 704
     y: 357
 - name: Item Box 4
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 81
@@ -126,7 +126,7 @@
     x: 712
     y: 356
 - name: Item Box 5
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: lightning_shield
   obj_id: 53
@@ -137,7 +137,7 @@
     x: 612
     y: 164
 - name: Item Box 6
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: flame_shield
   obj_id: 94
@@ -148,7 +148,7 @@
     x: 816
     y: 388
 - name: Item Box 7
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 225
@@ -159,7 +159,7 @@
     x: 1609
     y: 500
 - name: Item Box 8
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: 1_up
   obj_id: 229
@@ -170,7 +170,7 @@
     x: 1616
     y: 500
 - name: Item Box 9
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 230
@@ -181,7 +181,7 @@
     x: 1623
     y: 500
 - name: Item Box 10
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: power_sneakers
   obj_id: 290
@@ -192,7 +192,7 @@
     x: 1932
     y: 324
 - name: Item Box 11
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: water_shield
   obj_id: 103
@@ -203,7 +203,7 @@
     x: 880
     y: 189
 - name: Item Box 12
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: invincibility
   obj_id: 152
@@ -214,7 +214,7 @@
     x: 1168
     y: 170
 - name: Item Box 13
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 238
@@ -225,7 +225,7 @@
     x: 1676
     y: 45
 - name: Item Box 14
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: invincibility
   obj_id: 242
@@ -236,7 +236,7 @@
     x: 1684
     y: 45
 - name: Item Box 15
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: invincibility
   obj_id: 308
@@ -247,7 +247,7 @@
     x: 2060
     y: 389
 - name: Item Box 16
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: lightning_shield
   obj_id: 296
@@ -258,7 +258,7 @@
     x: 1968
     y: 437
 - name: Item Box 17
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 380
@@ -269,7 +269,7 @@
     x: 2404
     y: 324
 - name: Item Box 18
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 361
@@ -280,7 +280,7 @@
     x: 2345
     y: 341
 - name: Item Box 19
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: lightning_shield
   obj_id: 368
@@ -291,7 +291,7 @@
     x: 2352
     y: 341
 - name: Item Box 20
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 371
@@ -302,7 +302,7 @@
     x: 2359
     y: 341
 - name: Item Box 21
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: water_shield
   obj_id: 460
@@ -313,7 +313,7 @@
     x: 2874
     y: 406
 - name: Item Box 22
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 480
@@ -324,7 +324,7 @@
     x: 3080
     y: 309
 - name: Item Box 23
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: lightning_shield
   obj_id: 481
@@ -335,7 +335,7 @@
     x: 3088
     y: 309
 - name: Item Box 24
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 482
@@ -346,7 +346,7 @@
     x: 3095
     y: 309
 - name: Item Box 25
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: power_sneakers
   obj_id: 0
@@ -356,7 +356,7 @@
     x: 52
     y: 514
 - name: Item Box 26
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 27
@@ -366,7 +366,7 @@
     x: 361
     y: 661
 - name: Item Box 27
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 28
@@ -376,7 +376,7 @@
     x: 368
     y: 662
 - name: Item Box 28
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 30
@@ -386,7 +386,7 @@
     x: 375
     y: 662
 - name: Item Box 29
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 54
@@ -396,7 +396,7 @@
     x: 612
     y: 610
 - name: Item Box 30
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 56
@@ -406,7 +406,7 @@
     x: 620
     y: 610
 - name: Item Box 31
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 59
@@ -416,7 +416,7 @@
     x: 628
     y: 610
 - name: Item Box 32
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 63
@@ -426,7 +426,7 @@
     x: 636
     y: 610
 - name: Item Box 33
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 61
@@ -436,7 +436,7 @@
     x: 632
     y: 677
 - name: Item Box 34
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: 1_up
   obj_id: 64
@@ -446,7 +446,7 @@
     x: 640
     y: 677
 - name: Item Box 35
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 68
@@ -456,7 +456,7 @@
     x: 648
     y: 677
 - name: Item Box 36
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 87
@@ -466,7 +466,7 @@
     x: 777
     y: 566
 - name: Item Box 37
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: lightning_shield
   obj_id: 88
@@ -476,7 +476,7 @@
     x: 784
     y: 566
 - name: Item Box 38
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 90
@@ -486,7 +486,7 @@
     x: 791
     y: 566
 - name: Item Box 39
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 114
@@ -496,7 +496,7 @@
     x: 952
     y: 645
 - name: Item Box 40
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 122
@@ -506,7 +506,7 @@
     x: 959
     y: 645
 - name: Item Box 41
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: super_ring
   obj_id: 123
@@ -516,7 +516,7 @@
     x: 968
     y: 645
 - name: Item Box 42
-  zone: Carnival Night
+  zone: Carnival Night Zone
   act: 1
   type: flame_shield
   obj_id: 376

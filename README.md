@@ -70,7 +70,7 @@ There are a few options for how zones and special stages are unlocked:
 1. All Unlocked: The game starts with all zones and special stages unlocked
 2. Characters Only: The game starts with all zones and special stages unlocked for a single character, and items are added to the item pool to unlock the other characters
 3. Zones Only: The game starts with a single zone unlocked for all characters, and one item per zone is added to the item pool to unlock those
-4. Zones and Characters: The game starts with a single zone for a single character, and items per zone, per character are added to the item pool. For example, you can find an "Angel Island - Sonic" item to unlock Angel Island Zone for just Sonic.
+4. Zones and Characters: The game starts with a single zone for a single character, and items per zone, per character are added to the item pool. For example, you can find an "Angel Island Zone - Sonic" item to unlock Angel Island Zone for just Sonic.
 
 ## Locations
 

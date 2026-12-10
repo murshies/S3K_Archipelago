@@ -1,5 +1,5 @@
 - name: Complete
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: complete
   obj_id: 0x8000
@@ -8,7 +8,7 @@
     - character: Tails
     - character: Knuckles
 - name: Big Ring 1
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: big_ring
   obj_id: 226
@@ -19,7 +19,7 @@
     x: 579
     y: 270
 - name: Big Ring 2
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: big_ring
   obj_id: 673
@@ -30,7 +30,7 @@
     x: 2436
     y: 366
 - name: Boss
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: boss
   obj_id: 0x8001
@@ -39,7 +39,7 @@
     - character: Tails
     - character: Knuckles
 - name: Item Box 1
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: 1_up
   obj_id: 259
@@ -50,7 +50,7 @@
     x: 713
     y: 122
 - name: Item Box 2
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: water_shield
   obj_id: 265
@@ -61,7 +61,7 @@
     x: 738
     y: 306
 - name: Item Box 3
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: 1_up
   obj_id: 287
@@ -72,7 +72,7 @@
     x: 852
     y: 361
 - name: Item Box 4
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: lightning_shield
   obj_id: 348
@@ -83,7 +83,7 @@
     x: 1136
     y: 209
 - name: Item Box 5
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: flame_shield
   obj_id: 414
@@ -94,7 +94,7 @@
     x: 1429
     y: 121
 - name: Item Box 6
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: lightning_shield
   obj_id: 494
@@ -105,7 +105,7 @@
     x: 1748
     y: 360
 - name: Item Box 7
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: super_ring
   obj_id: 523
@@ -116,7 +116,7 @@
     x: 1876
     y: 424
 - name: Item Box 8
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: water_shield
   obj_id: 549
@@ -127,7 +127,7 @@
     x: 2000
     y: 432
 - name: Item Box 9
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: 1_up
   obj_id: 545
@@ -138,7 +138,7 @@
     x: 1979
     y: 122
 - name: Item Box 10
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: 1_up
   obj_id: 589
@@ -149,7 +149,7 @@
     x: 2148
     y: 400
 - name: Item Box 11
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: super_ring
   obj_id: 576
@@ -160,7 +160,7 @@
     x: 2121
     y: 144
 - name: Item Box 12
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: water_shield
   obj_id: 578
@@ -171,7 +171,7 @@
     x: 2128
     y: 144
 - name: Item Box 13
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: super_ring
   obj_id: 582
@@ -182,7 +182,7 @@
     x: 2135
     y: 144
 - name: Item Box 14
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: flame_shield
   obj_id: 676
@@ -193,7 +193,7 @@
     x: 2448
     y: 65
 - name: Item Box 15
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: flame_shield
   obj_id: 185
@@ -203,7 +203,7 @@
     x: 196
     y: 465
 - name: Item Box 16
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: super_ring
   obj_id: 228
@@ -213,7 +213,7 @@
     x: 596
     y: 505
 - name: Item Box 17
-  zone: Angel Island
+  zone: Angel Island Zone
   act: 2
   type: lightning_shield
   obj_id: 292

@@ -86,11 +86,11 @@ class ZoneUnlocks(Choice):
        game
     2. zones_and_characters: Items will be added to the item pool for
        per-character, per-zone unlocks. For example, with this option selected,
-       "Angel Island - Sonic" can be found as a pickup. Note that
+       "Angel Island Zone - Sonic" can be found as a pickup. Note that
        Sonic-specific items will unlock the zone for both the Sonic-only save
        file and the Sonic & Tails save file.
     3. zones_only: Zones are unlocked for all characters with a single
-       pickup. For example, the item "Angel Island" will be added to the
+       pickup. For example, the item "Angel Island Zone" will be added to the
        item pool, and once it is found, all character will be able to visit
        Angel Island Zone.
     4. characters_only: All zones are unlocked for a character with a single

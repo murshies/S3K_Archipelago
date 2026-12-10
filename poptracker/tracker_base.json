@@ -111,22 +111,22 @@
                                                 "h_alignment": "left",
                                                 "rows": [
                                                     [
-                                                        "zone_angel_island",
-                                                        "zone_hydrocity",
-                                                        "zone_marble_garden",
-                                                        "zone_carnival_night",
-                                                        "zone_ice_cap",
-                                                        "zone_launch_base",
-                                                        "zone_mushroom_hill",
-                                                        "zone_flying_battery"
+                                                        "angel_island_zone",
+                                                        "hydrocity_zone",
+                                                        "marble_garden_zone",
+                                                        "carnival_night_zone",
+                                                        "ice_cap_zone",
+                                                        "launch_base_zone",
+                                                        "mushroom_hill_zone",
+                                                        "flying_battery_zone"
                                                     ],
                                                     [
-                                                        "zone_sandopolis",
-                                                        "zone_lava_reef",
-                                                        "zone_hidden_palace",
-                                                        "zone_sky_sanctuary",
-                                                        "zone_death_egg",
-                                                        "zone_doomsday"
+                                                        "sandopolis_zone",
+                                                        "lava_reef_zone",
+                                                        "hidden_palace_zone",
+                                                        "sky_sanctuary_zone",
+                                                        "death_egg_zone",
+                                                        "doomsday_zone"
                                                     ]
                                                 ]
                                             }
@@ -141,22 +141,22 @@
                                                 "h_alignment": "left",
                                                 "rows": [
                                                     [
-                                                        "zone_special_stage_1",
-                                                        "zone_special_stage_2",
-                                                        "zone_special_stage_3",
-                                                        "zone_special_stage_4",
-                                                        "zone_special_stage_5",
-                                                        "zone_special_stage_6",
-                                                        "zone_special_stage_7"
+                                                        "special_stage_1",
+                                                        "special_stage_2",
+                                                        "special_stage_3",
+                                                        "special_stage_4",
+                                                        "special_stage_5",
+                                                        "special_stage_6",
+                                                        "special_stage_7"
                                                     ],
                                                     [
-                                                        "zone_special_stage_8",
-                                                        "zone_special_stage_9",
-                                                        "zone_special_stage_10",
-                                                        "zone_special_stage_11",
-                                                        "zone_special_stage_12",
-                                                        "zone_special_stage_13",
-                                                        "zone_special_stage_14"
+                                                        "special_stage_8",
+                                                        "special_stage_9",
+                                                        "special_stage_10",
+                                                        "special_stage_11",
+                                                        "special_stage_12",
+                                                        "special_stage_13",
+                                                        "special_stage_14"
                                                     ]
                                                 ]
                                             }
@@ -198,73 +198,73 @@
                                                 "h_alignment": "left",
                                                 "rows": [
                                                     [
-                                                        "zone_angel_island_sonic",
-                                                        "zone_angel_island_tails",
-                                                        "zone_angel_island_knuckles"
+                                                        "angel_island_zone_sonic",
+                                                        "angel_island_zone_tails",
+                                                        "angel_island_zone_knuckles"
                                                     ],
                                                     [
-                                                        "zone_marble_garden_sonic",
-                                                        "zone_marble_garden_tails",
-                                                        "zone_marble_garden_knuckles"
+                                                        "marble_garden_zone_sonic",
+                                                        "marble_garden_zone_tails",
+                                                        "marble_garden_zone_knuckles"
                                                     ],
                                                     [
-                                                        "zone_ice_cap_sonic",
-                                                        "zone_ice_cap_tails",
-                                                        "zone_ice_cap_knuckles"
+                                                        "ice_cap_zone_sonic",
+                                                        "ice_cap_zone_tails",
+                                                        "ice_cap_zone_knuckles"
                                                     ],
                                                     [
-                                                        "zone_mushroom_hill_sonic",
-                                                        "zone_mushroom_hill_tails",
-                                                        "zone_mushroom_hill_knuckles"
+                                                        "mushroom_hill_zone_sonic",
+                                                        "mushroom_hill_zone_tails",
+                                                        "mushroom_hill_zone_knuckles"
                                                     ],
                                                     [
-                                                        "zone_sandopolis_sonic",
-                                                        "zone_sandopolis_tails",
-                                                        "zone_sandopolis_knuckles"
+                                                        "sandopolis_zone_sonic",
+                                                        "sandopolis_zone_tails",
+                                                        "sandopolis_zone_knuckles"
                                                     ],
                                                     [
-                                                        "zone_hidden_palace_sonic",
-                                                        "zone_hidden_palace_tails",
-                                                        "zone_hidden_palace_knuckles"
+                                                        "hidden_palace_zone_sonic",
+                                                        "hidden_palace_zone_tails",
+                                                        "hidden_palace_zone_knuckles"
                                                     ],
                                                     [
-                                                        "zone_knuckles_sky_sanctuary_knuckles",
-                                                        "zone_doomsday_sonic"
+                                                        "knuckles_sky_sanctuary_zone_knuckles",
+                                                        "doomsday_zone_sonic"
                                                     ],
                                                     [
-                                                        "zone_special_stage_2_sonic",
-                                                        "zone_special_stage_2_tails",
-                                                        "zone_special_stage_2_knuckles"
+                                                        "special_stage_2_sonic",
+                                                        "special_stage_2_tails",
+                                                        "special_stage_2_knuckles"
                                                     ],
                                                     [
-                                                        "zone_special_stage_4_sonic",
-                                                        "zone_special_stage_4_tails",
-                                                        "zone_special_stage_4_knuckles"
+                                                        "special_stage_4_sonic",
+                                                        "special_stage_4_tails",
+                                                        "special_stage_4_knuckles"
                                                     ],
                                                     [
-                                                        "zone_special_stage_6_sonic",
-                                                        "zone_special_stage_6_tails",
-                                                        "zone_special_stage_6_knuckles"
+                                                        "special_stage_6_sonic",
+                                                        "special_stage_6_tails",
+                                                        "special_stage_6_knuckles"
                                                     ],
                                                     [
-                                                        "zone_special_stage_8_sonic",
-                                                        "zone_special_stage_8_tails",
-                                                        "zone_special_stage_8_knuckles"
+                                                        "special_stage_8_sonic",
+                                                        "special_stage_8_tails",
+                                                        "special_stage_8_knuckles"
                                                     ],
                                                     [
-                                                        "zone_special_stage_10_sonic",
-                                                        "zone_special_stage_10_tails",
-                                                        "zone_special_stage_10_knuckles"
+                                                        "special_stage_10_sonic",
+                                                        "special_stage_10_tails",
+                                                        "special_stage_10_knuckles"
                                                     ],
                                                     [
-                                                        "zone_special_stage_12_sonic",
-                                                        "zone_special_stage_12_tails",
-                                                        "zone_special_stage_12_knuckles"
+                                                        "special_stage_12_sonic",
+                                                        "special_stage_12_tails",
+                                                        "special_stage_12_knuckles"
                                                     ],
                                                     [
-                                                        "zone_special_stage_14_sonic",
-                                                        "zone_special_stage_14_tails",
-                                                        "zone_special_stage_14_knuckles"
+                                                        "special_stage_14_sonic",
+                                                        "special_stage_14_tails",
+                                                        "special_stage_14_knuckles"
                                                     ]
                                                 ]
                                             },
@@ -275,74 +275,72 @@
                                                 "h_alignment": "left",
                                                 "rows": [
                                                     [
-                                                        "zone_hydrocity_sonic",
-                                                        "zone_hydrocity_tails",
-                                                        "zone_hydrocity_knuckles"
+                                                        "hydrocity_zone_sonic",
+                                                        "hydrocity_zone_tails",
+                                                        "hydrocity_zone_knuckles"
                                                     ],
                                                     [
-                                                        "zone_carnival_night_sonic",
-                                                        "zone_carnival_night_tails",
-                                                        "zone_carnival_night_knuckles"
+                                                        "carnival_night_zone_sonic",
+                                                        "carnival_night_zone_tails",
+                                                        "carnival_night_zone_knuckles"
                                                     ],
                                                     [
-                                                        "zone_launch_base_sonic",
-                                                        "zone_launch_base_tails",
-                                                        "zone_launch_base_knuckles"
+                                                        "launch_base_zone_sonic",
+                                                        "launch_base_zone_tails",
+                                                        "launch_base_zone_knuckles"
                                                     ],
                                                     [
-                                                        "zone_flying_battery_sonic",
-                                                        "zone_flying_battery_tails",
-                                                        "zone_flying_battery_knuckles"
+                                                        "flying_battery_zone_sonic",
+                                                        "flying_battery_zone_tails",
+                                                        "flying_battery_zone_knuckles"
                                                     ],
                                                     [
-                                                        "zone_lava_reef_sonic",
-                                                        "zone_lava_reef_tails",
-                                                        "zone_lava_reef_knuckles"
+                                                        "lava_reef_zone_sonic",
+                                                        "lava_reef_zone_tails",
+                                                        "lava_reef_zone_knuckles"
                                                     ],
                                                     [
-                                                        "zone_sky_sanctuary_sonic",
-                                                        "zone_sky_sanctuary_tails",
-                                                        "zone_sky_sanctuary_knuckles"
+                                                        "sky_sanctuary_zone_sonic",
+                                                        "sky_sanctuary_zone_tails"
                                                     ],
                                                     [
-                                                        "zone_death_egg_sonic",
-                                                        "zone_death_egg_tails",
-                                                        "zone_death_egg_knuckles"
+                                                        "death_egg_zone_sonic",
+                                                        "death_egg_zone_tails"
                                                     ],
                                                     [
-                                                        "zone_special_stage_1_sonic",
-                                                        "zone_special_stage_1_tails",
-                                                        "zone_special_stage_1_knuckles"
+                                                        "special_stage_1_sonic",
+                                                        "special_stage_1_tails",
+                                                        "special_stage_1_knuckles"
                                                     ],
                                                     [
-                                                        "zone_special_stage_3_sonic",
-                                                        "zone_special_stage_3_tails",
-                                                        "zone_special_stage_3_knuckles"
+                                                        "special_stage_3_sonic",
+                                                        "special_stage_3_tails",
+                                                        "special_stage_3_knuckles"
                                                     ],
                                                     [
-                                                        "zone_special_stage_5_sonic",
-                                                        "zone_special_stage_5_tails",
-                                                        "zone_special_stage_5_knuckles"
+                                                        "special_stage_5_sonic",
+                                                        "special_stage_5_tails",
+                                                        "special_stage_5_knuckles"
                                                     ],
                                                     [
-                                                        "zone_special_stage_7_sonic",
-                                                        "zone_special_stage_7_tails",
-                                                        "zone_special_stage_7_knuckles"
+                                                        "special_stage_7_sonic",
+                                                        "special_stage_7_tails",
+                                                        "special_stage_7_knuckles"
                                                     ],
                                                     [
-                                                        "zone_special_stage_9_sonic",
-                                                        "zone_special_stage_9_tails",
-                                                        "zone_special_stage_9_knuckles"
+                                                        "special_stage_9_sonic",
+                                                        "special_stage_9_tails",
+                                                        "special_stage_9_knuckles"
                                                     ],
                                                     [
-                                                        "zone_special_stage_11_sonic",
-                                                        "zone_special_stage_11_tails",
-                                                        "zone_special_stage_11_knuckles"
+                                                        "special_stage_11_sonic",
+                                                        "special_stage_11_tails",
+                                                        "special_stage_11_knuckles"
                                                     ],
                                                     [
-                                                        "zone_special_stage_13_sonic",
-                                                        "zone_special_stage_13_tails",
-                                                        "zone_special_stage_13_knuckles"
+                                                        "special_stage_13_sonic",
+                                                        "special_stage_13_tails",
+                                                        "special_stage_13_knuckles"
                                                     ]
                                                 ]
                                             }

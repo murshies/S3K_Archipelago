@@ -1,11 +1,11 @@
 - name: Complete
-  zone: Doomsday
+  zone: Doomsday Zone
   type: complete
   obj_id: 0x8000
   requirements:
     - character: Sonic
 - name: Boss
-  zone: Doomsday
+  zone: Doomsday Zone
   type: boss
   obj_id: 0x8001
   requirements:

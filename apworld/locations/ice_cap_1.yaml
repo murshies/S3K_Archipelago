@@ -1,5 +1,5 @@
 - name: Complete
-  zone: Ice Cap
+  zone: Ice Cap Zone
   act: 1
   type: complete
   obj_id: 0x8000
@@ -8,7 +8,7 @@
     - character: Tails
     - character: Knuckles
 - name: Big Ring 1
-  zone: Ice Cap
+  zone: Ice Cap Zone
   act: 1
   type: big_ring
   obj_id: 35
@@ -20,7 +20,7 @@
     x: 951
     y: 346
 - name: Big Ring 2
-  zone: Ice Cap
+  zone: Ice Cap Zone
   act: 1
   type: big_ring
   obj_id: 58
@@ -32,7 +32,7 @@
     x: 1240
     y: 58
 - name: Miniboss
-  zone: Ice Cap
+  zone: Ice Cap Zone
   act: 1
   type: miniboss
   obj_id: 0x8001
@@ -41,7 +41,7 @@
     - character: Tails
     - character: Knuckles
 - name: Item Box 1
-  zone: Ice Cap
+  zone: Ice Cap Zone
   act: 1
   type: lightning_shield
   obj_id: 65
@@ -53,7 +53,7 @@
     x: 1319
     y: 293
 - name: Item Box 2
-  zone: Ice Cap
+  zone: Ice Cap Zone
   act: 1
   type: super_ring
   obj_id: 154
@@ -65,7 +65,7 @@
     x: 2045
     y: 69
 - name: Item Box 3
-  zone: Ice Cap
+  zone: Ice Cap Zone
   act: 1
   type: invincibility
   obj_id: 245
@@ -83,7 +83,7 @@
     x: 3326
     y: 198
 - name: Item Box 4
-  zone: Ice Cap
+  zone: Ice Cap Zone
   act: 1
   type: lightning_shield
   obj_id: 108

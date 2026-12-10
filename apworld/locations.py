@@ -7,21 +7,21 @@ import typing
 import yaml
 
 ZONE_ORDER = (
-    'Angel Island',
-    'Hydrocity',
-    'Marble Garden',
-    'Carnival Night',
-    'Ice Cap',
-    'Launch Base',
-    'Mushroom Hill',
-    'Flying Battery',
-    'Sandopolis',
-    'Lava Reef',
-    'Hidden Palace',
-    'Sky Sanctuary',
-    'Knuckles Sky Sanctuary',
-    'Death Egg',
-    'Doomsday',
+    'Angel Island Zone',
+    'Hydrocity Zone',
+    'Marble Garden Zone',
+    'Carnival Night Zone',
+    'Ice Cap Zone',
+    'Launch Base Zone',
+    'Mushroom Hill Zone',
+    'Flying Battery Zone',
+    'Sandopolis Zone',
+    'Lava Reef Zone',
+    'Hidden Palace Zone',
+    'Sky Sanctuary Zone',
+    'Knuckles Sky Sanctuary Zone',
+    'Death Egg Zone',
+    'Doomsday Zone',
     'Special Stage 1',
     'Special Stage 2',
     'Special Stage 3',
@@ -39,21 +39,21 @@ ZONE_ORDER = (
 )
 
 ZONE_ABBREVS = {
-    'Angel Island': 'AIZ',
-    'Hydrocity': 'HCZ',
-    'Marble Garden': 'MGZ',
-    'Carnival Night': 'CNZ',
-    'Ice Cap': 'ICZ',
-    'Launch Base': 'LBZ',
-    'Mushroom Hill': 'MHZ',
-    'Flying Battery': 'FBZ',
-    'Sandopolis': 'SZ',
-    'Lava Reef': 'LRZ',
-    'Hidden Palace': 'HPZ',
-    'Sky Sanctuary': 'SSZ',
-    'Knuckles Sky Sanctuary': 'KSSZ',
-    'Death Egg': 'DEZ',
-    'Doomsday': 'DDZ',
+    'Angel Island Zone': 'AIZ',
+    'Hydrocity Zone': 'HCZ',
+    'Marble Garden Zone': 'MGZ',
+    'Carnival Night Zone': 'CNZ',
+    'Ice Cap Zone': 'ICZ',
+    'Launch Base Zone': 'LBZ',
+    'Mushroom Hill Zone': 'MHZ',
+    'Flying Battery Zone': 'FBZ',
+    'Sandopolis Zone': 'SZ',
+    'Lava Reef Zone': 'LRZ',
+    'Hidden Palace Zone': 'HPZ',
+    'Sky Sanctuary Zone': 'SSZ',
+    'Knuckles Sky Sanctuary Zone': 'KSSZ',
+    'Death Egg Zone': 'DEZ',
+    'Doomsday Zone': 'DDZ',
     'Special Stage 1': 'SS1',
     'Special Stage 2': 'SS2',
     'Special Stage 3': 'SS3',
@@ -232,8 +232,8 @@ class Location:
 
 def format_display_name(zone: str, act: typing.Optional[int], name: str) -> str:
     """
-    Builds the name Archipelago uses for a location, e.g. "Hydrocity Act 1 -
-    Item Box 3".
+    Builds the name Archipelago uses for a location, e.g.
+    "Hydrocity Zone Act 1 - Item Box 3".
     """
     if not act:
         act_str = ''

@@ -1,5 +1,5 @@
 - name: Complete
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: complete
   obj_id: 0x8000
@@ -8,7 +8,7 @@
     - character: Tails
     - character: Knuckles
 - name: Big Ring 1
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: big_ring
   obj_id: 141
@@ -20,7 +20,7 @@
     x: 1287
     y: 360
 - name: Big Ring 2
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: big_ring
   obj_id: 328
@@ -32,7 +32,7 @@
     x: 3142
     y: 295
 - name: Miniboss
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: miniboss
   obj_id: 0x8001
@@ -41,7 +41,7 @@
     - character: Tails
     - character: Knuckles
 - name: Item Box 1
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 0
@@ -53,7 +53,7 @@
     x: 74
     y: 246
 - name: Item Box 2
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 7
@@ -65,7 +65,7 @@
     x: 220
     y: 373
 - name: Item Box 3
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: lightning_shield
   obj_id: 84
@@ -77,7 +77,7 @@
     x: 1028
     y: 52
 - name: Item Box 4
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 85
@@ -89,7 +89,7 @@
     x: 1036
     y: 52
 - name: Item Box 5
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: 1_up
   obj_id: 133
@@ -101,7 +101,7 @@
     x: 1254
     y: 124
 - name: Item Box 6
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: invincibility
   obj_id: 30
@@ -113,7 +113,7 @@
     x: 675
     y: 436
 - name: Item Box 7
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 31
@@ -125,7 +125,7 @@
     x: 684
     y: 436
 - name: Item Box 8
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 90
@@ -137,7 +137,7 @@
     x: 1060
     y: 502
 - name: Item Box 9
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 109
@@ -149,7 +149,7 @@
     x: 1156
     y: 516
 - name: Item Box 10
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: water_shield
   obj_id: 143
@@ -161,7 +161,7 @@
     x: 1336
     y: 532
 - name: Item Box 11
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: water_shield
   obj_id: 113
@@ -173,7 +173,7 @@
     x: 1192
     y: 277
 - name: Item Box 12
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 112
@@ -185,7 +185,7 @@
     x: 1200
     y: 277
 - name: Item Box 13
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: lightning_shield
   obj_id: 177
@@ -197,7 +197,7 @@
     x: 1890
     y: 220
 - name: Item Box 14
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 290
@@ -209,7 +209,7 @@
     x: 2748
     y: 292
 - name: Item Box 15
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: 1_up
   obj_id: 294
@@ -221,7 +221,7 @@
     x: 2756
     y: 292
 - name: Item Box 16
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: 1_up
   obj_id: 299
@@ -233,7 +233,7 @@
     x: 2808
     y: 469
 - name: Item Box 17
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 339
@@ -245,7 +245,7 @@
     x: 3196
     y: 405
 - name: Item Box 18
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 323
@@ -257,7 +257,7 @@
     x: 3140
     y: 501
 - name: Item Box 19
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: water_shield
   obj_id: 324
@@ -269,7 +269,7 @@
     x: 3148
     y: 501
 - name: Item Box 20
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 376
@@ -281,7 +281,7 @@
     x: 3416
     y: 469
 - name: Item Box 21
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 305
@@ -293,7 +293,7 @@
     x: 2919
     y: 149
 - name: Item Box 22
-  zone: Hydrocity
+  zone: Hydrocity Zone
   act: 1
   type: super_ring
   obj_id: 341

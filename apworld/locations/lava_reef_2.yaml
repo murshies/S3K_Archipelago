@@ -1,5 +1,5 @@
 - name: Complete
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: complete
   obj_id: 0x8000
@@ -8,7 +8,7 @@
     - character: Tails
     - character: Knuckles
 - name: Big Ring 1
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: big_ring
   obj_id: 152
@@ -19,7 +19,7 @@
     x: 1400
     y: 424
 - name: Big Ring 2
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: big_ring
   obj_id: 225
@@ -30,7 +30,7 @@
     x: 1784
     y: 520
 - name: Big Ring 3
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: big_ring
   obj_id: 287
@@ -41,7 +41,7 @@
     x: 2136
     y: 104
 - name: Big Ring 4
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: big_ring
   obj_id: 318
@@ -52,7 +52,7 @@
     x: 2456
     y: 391
 - name: Big Ring 5
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: big_ring
   obj_id: 125
@@ -62,7 +62,7 @@
     x: 1304
     y: 712
 - name: Item Box 1
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: flame_shield
   obj_id: 7
@@ -74,7 +74,7 @@
     x: 736
     y: 342
 - name: Item Box 2
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: robotnik
   obj_id: 68
@@ -86,7 +86,7 @@
     x: 1044
     y: 469
 - name: Item Box 3
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: robotnik
   obj_id: 69
@@ -98,7 +98,7 @@
     x: 1052
     y: 469
 - name: Item Box 4
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: super_ring
   obj_id: 30
@@ -109,7 +109,7 @@
     x: 886
     y: 84
 - name: Item Box 5
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: super_ring
   obj_id: 28
@@ -120,7 +120,7 @@
     x: 873
     y: 84
 - name: Item Box 6
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: invincibility
   obj_id: 82
@@ -131,7 +131,7 @@
     x: 1120
     y: 101
 - name: Item Box 7
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: water_shield
   obj_id: 100
@@ -142,7 +142,7 @@
     x: 1180
     y: 206
 - name: Item Box 8
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: flame_shield
   obj_id: 188
@@ -153,7 +153,7 @@
     x: 1588
     y: 453
 - name: Item Box 9
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: super_ring
   obj_id: 243
@@ -164,7 +164,7 @@
     x: 1879
     y: 116
 - name: Item Box 10
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: flame_shield
   obj_id: 237
@@ -175,7 +175,7 @@
     x: 1865
     y: 116
 - name: Item Box 11
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: lightning_shield
   obj_id: 305
@@ -186,7 +186,7 @@
     x: 2268
     y: 389
 - name: Item Box 12
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: super_ring
   obj_id: 304
@@ -197,7 +197,7 @@
     x: 2260
     y: 389
 - name: Item Box 13
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: 1_up
   obj_id: 438
@@ -211,7 +211,7 @@
     x: 3740
     y: 198
 - name: Item Box 14
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: super_ring
   obj_id: 439
@@ -223,7 +223,7 @@
     x: 3748
     y: 190
 - name: Item Box 15
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: super_ring
   obj_id: 441
@@ -235,7 +235,7 @@
     x: 3756
     y: 182
 - name: Item Box 16
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: flame_shield
   obj_id: 34
@@ -245,7 +245,7 @@
     x: 928
     y: 542
 - name: Item Box 17
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 2
   type: flame_shield
   obj_id: 190

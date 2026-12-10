@@ -1,5 +1,5 @@
 - name: Complete
-  zone: Hidden Palace
+  zone: Hidden Palace Zone
   type: complete
   obj_id: 0x8000
   requirements:
@@ -7,7 +7,7 @@
     - character: Tails
     - character: Knuckles
 - name: Item Box 1
-  zone: Hidden Palace
+  zone: Hidden Palace Zone
   type: power_sneakers
   obj_id: 7
   requirements:
@@ -16,7 +16,7 @@
     x: 220
     y: 405
 - name: Item Box 2
-  zone: Hidden Palace
+  zone: Hidden Palace Zone
   type: invincibility
   obj_id: 6
   requirements:
@@ -25,7 +25,7 @@
     x: 212
     y: 405
 - name: Item Box 3
-  zone: Hidden Palace
+  zone: Hidden Palace Zone
   type: water_shield
   obj_id: 3
   requirements:
@@ -34,7 +34,7 @@
     x: 204
     y: 405
 - name: Item Box 4
-  zone: Hidden Palace
+  zone: Hidden Palace Zone
   type: lightning_shield
   obj_id: 2
   requirements:
@@ -43,7 +43,7 @@
     x: 196
     y: 404
 - name: Item Box 5
-  zone: Hidden Palace
+  zone: Hidden Palace Zone
   type: flame_shield
   obj_id: 1
   requirements:
@@ -52,7 +52,7 @@
     x: 188
     y: 404
 - name: Item Box 6
-  zone: Hidden Palace
+  zone: Hidden Palace Zone
   type: super_ring
   obj_id: 0
   requirements:
@@ -61,7 +61,7 @@
     x: 180
     y: 404
 - name: Item Box 7
-  zone: Hidden Palace
+  zone: Hidden Palace Zone
   type: super_ring
   obj_id: 22
   requirements:
@@ -70,7 +70,7 @@
     x: 604
     y: 373
 - name: Item Box 8
-  zone: Hidden Palace
+  zone: Hidden Palace Zone
   type: super_ring
   obj_id: 23
   requirements:
@@ -79,7 +79,7 @@
     x: 612
     y: 373
 - name: Item Box 9
-  zone: Hidden Palace
+  zone: Hidden Palace Zone
   type: 1_up
   obj_id: 24
   requirements:
@@ -88,7 +88,7 @@
     x: 620
     y: 373
 - name: Item Box 10
-  zone: Hidden Palace
+  zone: Hidden Palace Zone
   type: super_ring
   obj_id: 28
   requirements:

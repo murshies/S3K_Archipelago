@@ -1,5 +1,5 @@
 - name: Complete
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 3
   type: complete
   obj_id: 0x8000
@@ -7,7 +7,7 @@
     - character: Sonic
     - character: Tails
 - name: Boss
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 3
   type: boss
   obj_id: 0x8001
@@ -15,7 +15,7 @@
     - character: Sonic
     - character: Tails
 - name: Item Box 1
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 3
   type: lightning_shield
   obj_id: 34
@@ -26,7 +26,7 @@
     x: 834
     y: 298
 - name: Item Box 2
-  zone: Lava Reef
+  zone: Lava Reef Zone
   act: 3
   type: flame_shield
   obj_id: 26

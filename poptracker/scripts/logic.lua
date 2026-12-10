@@ -18,9 +18,9 @@ EMERALDS_FOR_CHAOS_HUNT = 7
 EMERALDS_FOR_SUPER_HUNT = 14
 
 GOAL_ZONES = {
-   [GOAL_DOOMSDAY] = "Doomsday",
-   [GOAL_KNUCKLES_SKY_SANCTUARY] = "Knuckles Sky Sanctuary",
-   [GOAL_DEATH_EGG] = "Death Egg",
+   [GOAL_DOOMSDAY] = "Doomsday Zone",
+   [GOAL_KNUCKLES_SKY_SANCTUARY] = "Knuckles Sky Sanctuary Zone",
+   [GOAL_DEATH_EGG] = "Death Egg Zone",
 }
 
 LOCATIONS_BY_ID = {}
@@ -47,11 +47,11 @@ local function count(code)
 end
 
 local function zone_item(zone)
-   return "zone_" .. slugify(zone)
+   return slugify(zone)
 end
 
 local function zone_char_item(zone, char)
-   return "zone_" .. slugify(zone) .. "_" .. slugify(char)
+   return slugify(zone) .. "_" .. slugify(char)
 end
 
 local function char_item(char)
@@ -113,8 +113,8 @@ local function in_seed(loc)
 end
 
 local function zone_item_for(zone)
-   if zone == "Knuckles Sky Sanctuary" then
-      return zone_item("Sky Sanctuary")
+   if zone == "Knuckles Sky Sanctuary Zone" then
+      return zone_item("Sky Sanctuary Zone")
    end
    return zone_item(zone)
 end
@@ -164,13 +164,13 @@ local function can_enter_zone(zone)
    if mode == ZONE_UNLOCKS_ZONES_ONLY then
       return has(zone_item_for(zone))
    elseif mode == ZONE_UNLOCKS_ZONES_AND_CHARACTERS then
-      if zone == "Doomsday" then
+      if zone == "Doomsday Zone" then
          return has(zone_char_item(zone, "Sonic"))
-      elseif zone == "Death Egg" then
+      elseif zone == "Death Egg Zone" then
          return has(zone_char_item(zone, "Sonic")) or has(zone_char_item(zone, "Tails"))
-      elseif zone == "Knuckles Sky Sanctuary" then
+      elseif zone == "Knuckles Sky Sanctuary Zone" then
          return has(zone_char_item(zone, "Knuckles"))
-      elseif zone == "Sky Sanctuary" then
+      elseif zone == "Sky Sanctuary Zone" then
          return has(zone_char_item(zone, "Sonic")) or has(zone_char_item(zone, "Tails"))
       else
          return has(zone_char_item(zone, "Sonic")) or has(zone_char_item(zone, "Tails")) or has(zone_char_item(zone, "Knuckles"))

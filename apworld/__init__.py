@@ -114,9 +114,9 @@ class S3KWorld(World):
         """
         zone_deny_list = (
             'Special Stage',
-            'Hidden Palace',
-            'Doomsday',
-            'Knuckles Sky Sanctuary',
+            consts.ZONE_HIDDEN_PALACE,
+            consts.ZONE_DOOMSDAY,
+            consts.ZONE_KNUCKLES_SKY_SANCTUARY,
         )
         valid_choices = []
         for item in zone_item_list:
@@ -191,6 +191,7 @@ class S3KWorld(World):
             'super_emeralds_goal',
             'big_rings_to_check',
             'death_link',
+            'logic_difficulty',
         )
 
     def hyper_state_available(self) -> bool:

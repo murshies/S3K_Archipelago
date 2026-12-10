@@ -1,5 +1,5 @@
 - name: Complete
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: complete
   obj_id: 0x8000
@@ -8,7 +8,7 @@
     - character: Tails
     - character: Knuckles
 - name: Big Ring 1
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: big_ring
   obj_id: 119
@@ -20,7 +20,7 @@
     x: 1040
     y: 230
 - name: Big Ring 2
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: big_ring
   obj_id: 251
@@ -32,7 +32,7 @@
     x: 1840
     y: 390
 - name: Big Ring 3
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: big_ring
   obj_id: 403
@@ -44,7 +44,7 @@
     x: 2640
     y: 166
 - name: Big Ring 4
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: big_ring
   obj_id: 536
@@ -56,7 +56,7 @@
     x: 3696
     y: 390
 - name: Big Ring 5
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: big_ring
   obj_id: 345
@@ -66,7 +66,7 @@
     x: 2288
     y: 518
 - name: Big Ring 6
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: big_ring
   obj_id: 452
@@ -76,7 +76,7 @@
     x: 2928
     y: 614
 - name: Boss
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: boss
   obj_id: 0x8001
@@ -85,7 +85,7 @@
     - character: Tails
     - character: Knuckles
 - name: Item Box 1
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: invincibility
   obj_id: 7
@@ -97,7 +97,7 @@
     x: 230
     y: 342
 - name: Item Box 2
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: water_shield
   obj_id: 28
@@ -109,7 +109,7 @@
     x: 408
     y: 326
 - name: Item Box 3
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: super_ring
   obj_id: 36
@@ -121,7 +121,7 @@
     x: 436
     y: 229
 - name: Item Box 4
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: super_ring
   obj_id: 39
@@ -133,7 +133,7 @@
     x: 444
     y: 229
 - name: Item Box 5
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: super_ring
   obj_id: 150
@@ -145,7 +145,7 @@
     x: 1202
     y: 357
 - name: Item Box 6
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: super_ring
   obj_id: 151
@@ -157,7 +157,7 @@
     x: 1210
     y: 357
 - name: Item Box 7
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: super_ring
   obj_id: 235
@@ -169,7 +169,7 @@
     x: 1768
     y: 524
 - name: Item Box 8
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: super_ring
   obj_id: 274
@@ -181,7 +181,7 @@
     x: 1944
     y: 460
 - name: Item Box 9
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: super_ring
   obj_id: 258
@@ -193,7 +193,7 @@
     x: 1876
     y: 349
 - name: Item Box 10
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: power_sneakers
   obj_id: 312
@@ -205,7 +205,7 @@
     x: 2129
     y: 184
 - name: Item Box 11
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: super_ring
   obj_id: 336
@@ -217,7 +217,7 @@
     x: 2242
     y: 277
 - name: Item Box 12
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: flame_shield
   obj_id: 324
@@ -229,7 +229,7 @@
     x: 2184
     y: 230
 - name: Item Box 13
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: 1_up
   obj_id: 484
@@ -241,7 +241,7 @@
     x: 3220
     y: 166
 - name: Item Box 14
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: water_shield
   obj_id: 486
@@ -253,7 +253,7 @@
     x: 3228
     y: 166
 - name: Item Box 15
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: lightning_shield
   obj_id: 488
@@ -265,7 +265,7 @@
     x: 3236
     y: 166
 - name: Item Box 16
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: flame_shield
   obj_id: 489
@@ -277,7 +277,7 @@
     x: 3244
     y: 166
 - name: Item Box 17
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: lightning_shield
   obj_id: 523
@@ -289,7 +289,7 @@
     x: 3620
     y: 158
 - name: Item Box 18
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: flame_shield
   obj_id: 524
@@ -301,7 +301,7 @@
     x: 3628
     y: 158
 - name: Item Box 19
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: invincibility
   obj_id: 55
@@ -311,7 +311,7 @@
     x: 600
     y: 453
 - name: Item Box 20
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: super_ring
   obj_id: 75
@@ -321,7 +321,7 @@
     x: 748
     y: 518
 - name: Item Box 21
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: invincibility
   obj_id: 396
@@ -331,7 +331,7 @@
     x: 2566
     y: 582
 - name: Item Box 22
-  zone: Mushroom Hill
+  zone: Mushroom Hill Zone
   act: 2
   type: super_ring
   obj_id: 417

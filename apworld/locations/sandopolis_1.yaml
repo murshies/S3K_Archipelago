@@ -1,5 +1,5 @@
 - name: Complete
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: complete
   obj_id: 0x8000
@@ -8,7 +8,7 @@
     - character: Tails
     - character: Knuckles
 - name: Big Ring 1
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: big_ring
   obj_id: 48
@@ -20,7 +20,7 @@
     x: 694
     y: 483
 - name: Big Ring 2
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: big_ring
   obj_id: 197
@@ -32,7 +32,7 @@
     x: 1621
     y: 355
 - name: Big Ring 3
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: big_ring
   obj_id: 228
@@ -44,7 +44,7 @@
     x: 1813
     y: 546
 - name: Big Ring 4
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: big_ring
   obj_id: 339
@@ -58,7 +58,7 @@
     x: 2390
     y: 67
 - name: Big Ring 5
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: big_ring
   obj_id: 380
@@ -70,7 +70,7 @@
     x: 2613
     y: 322
 - name: Big Ring 6
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: big_ring
   obj_id: 528
@@ -82,7 +82,7 @@
     x: 3562
     y: 500
 - name: Big Ring 7
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: big_ring
   obj_id: 574
@@ -92,7 +92,7 @@
     x: 3980
     y: 246
 - name: Miniboss
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: miniboss
   obj_id: 0x8001
@@ -101,7 +101,7 @@
     - character: Tails
     - character: Knuckles
 - name: Item Box 1
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: invincibility
   obj_id: 5
@@ -114,7 +114,7 @@
     x: 172
     y: 285
 - name: Item Box 2
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 6
@@ -127,7 +127,7 @@
     x: 180
     y: 285
 - name: Item Box 3
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 3
@@ -139,7 +139,7 @@
     x: 168
     y: 517
 - name: Item Box 4
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: invincibility
   obj_id: 35
@@ -151,7 +151,7 @@
     x: 536
     y: 742
 - name: Item Box 5
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 47
@@ -164,7 +164,7 @@
     x: 684
     y: 325
 - name: Item Box 6
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: flame_shield
   obj_id: 46
@@ -177,7 +177,7 @@
     x: 676
     y: 325
 - name: Item Box 7
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: 1_up
   obj_id: 102
@@ -187,7 +187,7 @@
     x: 1006
     y: 294
 - name: Item Box 8
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 84
@@ -199,7 +199,7 @@
     x: 916
     y: 613
 - name: Item Box 9
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 82
@@ -211,7 +211,7 @@
     x: 908
     y: 613
 - name: Item Box 10
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: 1_up
   obj_id: 60
@@ -231,7 +231,7 @@
     x: 782
     y: 38
 - name: Item Box 11
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 147
@@ -245,7 +245,7 @@
     x: 1300
     y: 230
 - name: Item Box 12
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: lightning_shield
   obj_id: 148
@@ -259,7 +259,7 @@
     x: 1308
     y: 230
 - name: Item Box 13
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: flame_shield
   obj_id: 104
@@ -271,7 +271,7 @@
     x: 1006
     y: 550
 - name: Item Box 14
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: invincibility
   obj_id: 154
@@ -283,7 +283,7 @@
     x: 1326
     y: 550
 - name: Item Box 15
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 163
@@ -295,7 +295,7 @@
     x: 1364
     y: 718
 - name: Item Box 16
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: invincibility
   obj_id: 160
@@ -307,7 +307,7 @@
     x: 1356
     y: 718
 - name: Item Box 17
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 287
@@ -319,7 +319,7 @@
     x: 2070
     y: 394
 - name: Item Box 18
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 244
@@ -331,7 +331,7 @@
     x: 1876
     y: 486
 - name: Item Box 19
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: invincibility
   obj_id: 242
@@ -343,7 +343,7 @@
     x: 1868
     y: 486
 - name: Item Box 20
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 292
@@ -355,7 +355,7 @@
     x: 2103
     y: 297
 - name: Item Box 21
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 307
@@ -367,7 +367,7 @@
     x: 2192
     y: 357
 - name: Item Box 22
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 333
@@ -379,7 +379,7 @@
     x: 2356
     y: 661
 - name: Item Box 23
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: lightning_shield
   obj_id: 334
@@ -391,7 +391,7 @@
     x: 2364
     y: 661
 - name: Item Box 24
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 388
@@ -403,7 +403,7 @@
     x: 2704
     y: 421
 - name: Item Box 25
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 387
@@ -415,7 +415,7 @@
     x: 2696
     y: 421
 - name: Item Box 26
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: water_shield
   obj_id: 442
@@ -427,7 +427,7 @@
     x: 3148
     y: 605
 - name: Item Box 27
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 444
@@ -439,7 +439,7 @@
     x: 3156
     y: 605
 - name: Item Box 28
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 449
@@ -455,7 +455,7 @@
     x: 3184
     y: 22
 - name: Item Box 29
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 451
@@ -469,7 +469,7 @@
     x: 3192
     y: 22
 - name: Item Box 30
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 480
@@ -479,7 +479,7 @@
     x: 3312
     y: 85
 - name: Item Box 31
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 483
@@ -489,7 +489,7 @@
     x: 3320
     y: 85
 - name: Item Box 32
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: flame_shield
   obj_id: 484
@@ -499,7 +499,7 @@
     x: 3328
     y: 85
 - name: Item Box 33
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 545
@@ -511,7 +511,7 @@
     x: 3756
     y: 486
 - name: Item Box 34
-  zone: Sandopolis
+  zone: Sandopolis Zone
   act: 1
   type: super_ring
   obj_id: 585

@@ -1,45 +1,45 @@
 - name: Complete
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: complete
   obj_id: 0x8000
   requirements:
     - character: Sonic
     - character: Tails
 - name: Boss
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: boss
   obj_id: 0x8001
   requirements:
     - character: Sonic
     - character: Tails
 - name: Mecha Sonic 1
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: boss
   obj_id: 0x8002
   requirements:
     - character: Sonic
     - character: Tails
 - name: Mecha Sonic 2
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: boss
   obj_id: 0x8003
   requirements:
     - character: Sonic
     - character: Tails
 - name: Complete
-  zone: Knuckles Sky Sanctuary
+  zone: Knuckles Sky Sanctuary Zone
   type: complete
   obj_id: 0x8000
   requirements:
     - character: Knuckles
 - name: Boss
-  zone: Knuckles Sky Sanctuary
+  zone: Knuckles Sky Sanctuary Zone
   type: boss
   obj_id: 0x8001
   requirements:
     - character: Knuckles
 - name: Item Box 1
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: lightning_shield
   obj_id: 111
   requirements:
@@ -49,7 +49,7 @@
     x: 940
     y: 870
 - name: Item Box 2
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: super_ring
   obj_id: 153
   requirements:
@@ -61,7 +61,7 @@
     x: 1232
     y: 743
 - name: Item Box 3
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: 1_up
   obj_id: 156
   requirements:
@@ -71,7 +71,7 @@
     x: 1240
     y: 743
 - name: Item Box 4
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: invincibility
   obj_id: 69
   requirements:
@@ -81,7 +81,7 @@
     x: 688
     y: 839
 - name: Item Box 5
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: water_shield
   obj_id: 10
   requirements:
@@ -91,7 +91,7 @@
     x: 192
     y: 597
 - name: Item Box 6
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: super_ring
   obj_id: 51
   requirements:
@@ -101,7 +101,7 @@
     x: 548
     y: 662
 - name: Item Box 7
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: super_ring
   obj_id: 52
   requirements:
@@ -111,7 +111,7 @@
     x: 556
     y: 662
 - name: Item Box 8
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: flame_shield
   obj_id: 101
   requirements:
@@ -121,7 +121,7 @@
     x: 857
     y: 438
 - name: Item Box 9
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: super_ring
   obj_id: 114
   requirements:
@@ -131,7 +131,7 @@
     x: 960
     y: 501
 - name: Item Box 10
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: invincibility
   obj_id: 116
   requirements:
@@ -141,7 +141,7 @@
     x: 972
     y: 646
 - name: Item Box 11
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: super_ring
   obj_id: 118
   requirements:
@@ -151,7 +151,7 @@
     x: 980
     y: 646
 - name: Item Box 12
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: 1_up
   obj_id: 166
   requirements:
@@ -161,7 +161,7 @@
     x: 1316
     y: 279
 - name: Item Box 13
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: super_ring
   obj_id: 79
   requirements:
@@ -171,7 +171,7 @@
     x: 732
     y: 278
 - name: Item Box 14
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: super_ring
   obj_id: 78
   requirements:
@@ -181,7 +181,7 @@
     x: 724
     y: 278
 - name: Item Box 15
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: 1_up
   obj_id: 62
   requirements:
@@ -191,7 +191,7 @@
     x: 648
     y: 142
 - name: Item Box 16
-  zone: Sky Sanctuary
+  zone: Sky Sanctuary Zone
   type: super_ring
   obj_id: 130
   requirements:

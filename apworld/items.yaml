@@ -38,97 +38,97 @@
     - Character
     - Knuckles
   progression: true
-- name: Angel Island
+- name: Angel Island Zone
   groups:
     - Level
     - Sonic
     - Tails
     - Knuckles
   progression: true
-- name: Hydrocity
+- name: Hydrocity Zone
   groups:
     - Level
     - Sonic
     - Tails
     - Knuckles
   progression: true
-- name: Marble Garden
+- name: Marble Garden Zone
   groups:
     - Level
     - Sonic
     - Tails
     - Knuckles
   progression: true
-- name: Carnival Night
+- name: Carnival Night Zone
   groups:
     - Level
     - Sonic
     - Tails
     - Knuckles
   progression: true
-- name: Ice Cap
+- name: Ice Cap Zone
   groups:
     - Level
     - Sonic
     - Tails
     - Knuckles
   progression: true
-- name: Launch Base
+- name: Launch Base Zone
   groups:
     - Level
     - Sonic
     - Tails
     - Knuckles
   progression: true
-- name: Mushroom Hill
+- name: Mushroom Hill Zone
   groups:
     - Level
     - Sonic
     - Tails
     - Knuckles
   progression: true
-- name: Flying Battery
+- name: Flying Battery Zone
   groups:
     - Level
     - Sonic
     - Tails
     - Knuckles
   progression: true
-- name: Sandopolis
+- name: Sandopolis Zone
   groups:
     - Level
     - Sonic
     - Tails
     - Knuckles
   progression: true
-- name: Lava Reef
+- name: Lava Reef Zone
   groups:
     - Level
     - Sonic
     - Tails
     - Knuckles
   progression: true
-- name: Hidden Palace
+- name: Hidden Palace Zone
   groups:
     - Level
     - Sonic
     - Tails
     - Knuckles
   progression: true
-- name: Sky Sanctuary
+- name: Sky Sanctuary Zone
   groups:
     - Level
     - Sonic
     - Tails
     - Knuckles
   progression: true
-- name: Death Egg
+- name: Death Egg Zone
   groups:
     - Level
     - Sonic
     - Tails
   progression: true
-- name: Doomsday
+- name: Doomsday Zone
   groups:
     - Level
     - Sonic
@@ -231,85 +231,85 @@
     - Tails
     - Knuckles
   progression: true
-- name: Angel Island - Sonic
+- name: Angel Island Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Hydrocity - Sonic
+- name: Hydrocity Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Marble Garden - Sonic
+- name: Marble Garden Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Carnival Night - Sonic
+- name: Carnival Night Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Ice Cap - Sonic
+- name: Ice Cap Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Launch Base - Sonic
+- name: Launch Base Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Mushroom Hill - Sonic
+- name: Mushroom Hill Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Flying Battery - Sonic
+- name: Flying Battery Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Sandopolis - Sonic
+- name: Sandopolis Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Lava Reef - Sonic
+- name: Lava Reef Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Hidden Palace - Sonic
+- name: Hidden Palace Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Sky Sanctuary - Sonic
+- name: Sky Sanctuary Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Death Egg - Sonic
+- name: Death Egg Zone - Sonic
   groups:
     - Level
     - Character
     - Sonic
   progression: true
-- name: Doomsday - Sonic
+- name: Doomsday Zone - Sonic
   groups:
     - Level
     - Character
@@ -399,79 +399,79 @@
     - Character
     - Sonic
   progression: true
-- name: Angel Island - Tails
+- name: Angel Island Zone - Tails
   groups:
     - Level
     - Character
     - Tails
   progression: true
-- name: Hydrocity - Tails
+- name: Hydrocity Zone - Tails
   groups:
     - Level
     - Character
     - Tails
   progression: true
-- name: Marble Garden - Tails
+- name: Marble Garden Zone - Tails
   groups:
     - Level
     - Character
     - Tails
   progression: true
-- name: Carnival Night - Tails
+- name: Carnival Night Zone - Tails
   groups:
     - Level
     - Character
     - Tails
   progression: true
-- name: Ice Cap - Tails
+- name: Ice Cap Zone - Tails
   groups:
     - Level
     - Character
     - Tails
   progression: true
-- name: Launch Base - Tails
+- name: Launch Base Zone - Tails
   groups:
     - Level
     - Character
     - Tails
   progression: true
-- name: Mushroom Hill - Tails
+- name: Mushroom Hill Zone - Tails
   groups:
     - Level
     - Character
     - Tails
   progression: true
-- name: Flying Battery - Tails
+- name: Flying Battery Zone - Tails
   groups:
     - Level
     - Character
     - Tails
   progression: true
-- name: Sandopolis - Tails
+- name: Sandopolis Zone - Tails
   groups:
     - Level
     - Character
     - Tails
   progression: true
-- name: Lava Reef - Tails
+- name: Lava Reef Zone - Tails
   groups:
     - Level
     - Character
     - Tails
   progression: true
-- name: Hidden Palace - Tails
+- name: Hidden Palace Zone - Tails
   groups:
     - Level
     - Character
     - Tails
   progression: true
-- name: Sky Sanctuary - Tails
+- name: Sky Sanctuary Zone - Tails
   groups:
     - Level
     - Character
     - Tails
   progression: true
-- name: Death Egg - Tails
+- name: Death Egg Zone - Tails
   groups:
     - Level
     - Character
@@ -561,73 +561,73 @@
     - Character
     - Tails
   progression: true
-- name: Angel Island - Knuckles
+- name: Angel Island Zone - Knuckles
   groups:
     - Level
     - Character
     - Knuckles
   progression: true
-- name: Hydrocity - Knuckles
+- name: Hydrocity Zone - Knuckles
   groups:
     - Level
     - Character
     - Knuckles
   progression: true
-- name: Marble Garden - Knuckles
+- name: Marble Garden Zone - Knuckles
   groups:
     - Level
     - Character
     - Knuckles
   progression: true
-- name: Carnival Night - Knuckles
+- name: Carnival Night Zone - Knuckles
   groups:
     - Level
     - Character
     - Knuckles
   progression: true
-- name: Ice Cap - Knuckles
+- name: Ice Cap Zone - Knuckles
   groups:
     - Level
     - Character
     - Knuckles
   progression: true
-- name: Launch Base - Knuckles
+- name: Launch Base Zone - Knuckles
   groups:
     - Level
     - Character
     - Knuckles
   progression: true
-- name: Mushroom Hill - Knuckles
+- name: Mushroom Hill Zone - Knuckles
   groups:
     - Level
     - Character
     - Knuckles
   progression: true
-- name: Flying Battery - Knuckles
+- name: Flying Battery Zone - Knuckles
   groups:
     - Level
     - Character
     - Knuckles
   progression: true
-- name: Sandopolis - Knuckles
+- name: Sandopolis Zone - Knuckles
   groups:
     - Level
     - Character
     - Knuckles
   progression: true
-- name: Lava Reef - Knuckles
+- name: Lava Reef Zone - Knuckles
   groups:
     - Level
     - Character
     - Knuckles
   progression: true
-- name: Hidden Palace - Knuckles
+- name: Hidden Palace Zone - Knuckles
   groups:
     - Level
     - Character
     - Knuckles
   progression: true
-- name: Knuckles Sky Sanctuary - Knuckles
+- name: Knuckles Sky Sanctuary Zone - Knuckles
   groups:
     - Level
     - Character

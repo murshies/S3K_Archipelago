@@ -372,9 +372,9 @@ class S3KClient(BizHawkClient):
         """
         Get the respawn table bits for all item boxes and big rings in the item
         layout. This is usually the current act, but there is the one exception
-        of Angel Island act 1 post-burn cutscene items internally belonging to
-        act 2. Remember that zone and act are the values as reported by the
-        game.
+        of Angel Island Zone act 1 post-burn cutscene items internally
+        belonging to act 2. Remember that zone and act are the values as
+        reported by the game.
         """
         marks = {}
         checked = ctx.checked_locations | ctx.locations_checked

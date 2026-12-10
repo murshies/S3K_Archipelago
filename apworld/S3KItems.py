@@ -215,7 +215,7 @@ def filter_items(world: World, item_set: items.ItemSet) -> items.ItemSet:
         )
         item_code_set.update(item.code for item in matching)
     elif world.options.zone_unlocks.value == consts.ZONE_UNLOCKS_ZONES_AND_CHARACTERS:
-        # Per-character, per-zone items, for example Angel Island - Sonic
+        # Per-character, per-zone items, for example Angel Island Zone - Sonic
         matching = item_set.filter_items(
             lambda item: (items.ITEM_GROUP_CHARACTER in item.groups and
                           items.ITEM_GROUP_LEVEL in item.groups and

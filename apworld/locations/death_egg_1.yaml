@@ -2,7 +2,7 @@
 # platform that rises up. There are spikes on the wall blocking the path into
 # the area with these locations, making them impossible.
 - name: Complete
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: complete
   obj_id: 0x8000
@@ -10,7 +10,7 @@
     - character: Sonic
     - character: Tails
 - name: Miniboss
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: miniboss
   obj_id: 0x8001
@@ -18,7 +18,7 @@
     - character: Sonic
     - character: Tails
 - name: Item Box 1
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: water_shield
   obj_id: 8
@@ -29,7 +29,7 @@
     x: 244
     y: 470
 - name: Item Box 2
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: lightning_shield
   obj_id: 43
@@ -40,7 +40,7 @@
     x: 656
     y: 468
 - name: Item Box 3
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: lightning_shield
   obj_id: 62
@@ -51,7 +51,7 @@
     x: 896
     y: 613
 - name: Item Box 4
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: lightning_shield
   obj_id: 115
@@ -64,7 +64,7 @@
     x: 1232
     y: 628
 - name: Item Box 5
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: super_ring
   obj_id: 89
@@ -75,7 +75,7 @@
     x: 1068
     y: 421
 - name: Item Box 6
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: flame_shield
   obj_id: 214
@@ -86,7 +86,7 @@
     x: 1865
     y: 372
 - name: Item Box 7
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: lightning_shield
   obj_id: 215
@@ -97,7 +97,7 @@
     x: 1872
     y: 372
 - name: Item Box 8
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: water_shield
   obj_id: 217
@@ -108,7 +108,7 @@
     x: 1879
     y: 372
 - name: Item Box 9
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: super_ring
   obj_id: 218
@@ -119,7 +119,7 @@
     x: 1880
     y: 237
 - name: Item Box 10
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: super_ring
   obj_id: 219
@@ -130,7 +130,7 @@
     x: 1888
     y: 237
 - name: Item Box 11
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: super_ring
   obj_id: 220
@@ -141,7 +141,7 @@
     x: 1896
     y: 237
 - name: Item Box 12
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: lightning_shield
   obj_id: 233
@@ -152,7 +152,7 @@
     x: 1952
     y: 174
 - name: Item Box 13
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: invincibility
   obj_id: 273
@@ -163,7 +163,7 @@
     x: 2192
     y: 469
 - name: Item Box 14
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: super_ring
   obj_id: 356
@@ -174,7 +174,7 @@
     x: 3128
     y: 197
 - name: Item Box 15
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: super_ring
   obj_id: 357
@@ -185,7 +185,7 @@
     x: 3136
     y: 197
 - name: Item Box 16
-  zone: Death Egg
+  zone: Death Egg Zone
   act: 1
   type: super_ring
   obj_id: 358

@@ -527,8 +527,8 @@ class LocationBuffer:
             start = LOCATION_BUFFER_HEADER_SIZE + idx * LOCATION_BUFFER_SLOT_SIZE
             zone_act, id_high, id_low = data[start:start + LOCATION_BUFFER_SLOT_SIZE]
             # The game zeroes the buffer on startup. An all-zero slot would
-            # otherwise mean "Angel Island act 1, respawn index 0", which is
-            # not an item box, so it's safe to treat as empty.
+            # otherwise mean "Angel Island Zone act 1, respawn index 0", which
+            # is not an item box, so it's safe to treat as empty.
             if zone_act == 0 and id_high == 0 and id_low == 0:
                 slots.append(None)
                 continue
