@@ -64,8 +64,15 @@ local function refresh_entry(entry)
 end
 
 function refresh_location_list()
-    for _, entry in pairs(LOCATION_ITEMS) do
-        refresh_entry(entry)
+    Tracker.BulkUpdate = true
+    local refresh_ok, refresh_err = pcall(function()
+            for _, entry in pairs(LOCATION_ITEMS) do
+                refresh_entry(entry)
+            end
+    end)
+    Tracker.BulkUpdate = false
+    if not refresh_ok then
+        error(refresh_err)
     end
 end
 
@@ -136,10 +143,17 @@ local function create_item(loc)
     LOCATION_ITEMS[loc.id] = {item = item, loc = loc, style = nil}
 end
 
-for _, loc in ipairs(LOCATIONS) do
-    if loc.map ~= nil then
-        create_item(loc)
-    end
+Tracker.BulkUpdate = true
+local create_ok, create_err = pcall(function()
+        for _, loc in ipairs(LOCATIONS) do
+            if loc.map ~= nil then
+                create_item(loc)
+            end
+        end
+end)
+Tracker.BulkUpdate = false
+if not create_ok then
+    error(create_err)
 end
 
 ScriptHost:AddWatchForCode("s3k_location_list", "*", function(code)
@@ -150,7 +164,8 @@ ScriptHost:AddOnLocationSectionChangedHandler("s3k_location_list", function(sect
 end)
 ScriptHost:AddOnFrameHandler("s3k_location_list", function(elapsed)
     since_refresh = since_refresh + elapsed
-    if dirty and since_refresh >= REFRESH_INTERVAL then
+    local arch_connected = Archipelago ~= nil and Archipelago.PlayerNumber ~= -1
+    if dirty and since_refresh >= REFRESH_INTERVAL and arch_connected then
         dirty = false
         since_refresh = 0
         refresh_location_list()
