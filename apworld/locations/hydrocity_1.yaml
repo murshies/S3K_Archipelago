@@ -295,7 +295,7 @@
 - name: Item Box 22
   zone: Hydrocity Zone
   act: 1
-  type: super_ring
+  type: invincibility
   obj_id: 341
   requirements:
     - character: Sonic
