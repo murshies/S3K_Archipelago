@@ -50,11 +50,11 @@ local function zone_item(zone)
    return slugify(zone)
 end
 
-local function zone_char_item(zone, char)
+function zone_char_item(zone, char)
    return slugify(zone) .. "_" .. slugify(char)
 end
 
-local function char_item(char)
+function char_item(char)
    return "char_" .. slugify(char)
 end
 
@@ -90,6 +90,10 @@ local function big_rings_to_check()
    return count("setting_big_rings_to_check")
 end
 
+local function big_rings_checked()
+    return count("big_rings_checked")
+end
+
 local function chaos_emeralds(char)
    return count("chaos_emerald") + (count("progressive_super_state_"..string.lower(char)) * EMERALDS_FOR_CHAOS_HUNT)
 end
@@ -102,7 +106,7 @@ local function goal_applicable(goal, zone)
    return GOAL_ZONES[goal] == zone
 end
 
-local function is_enabled_goal_zone(zone)
+function is_enabled_goal_zone(zone)
    return goal_applicable(big_rings_goal(), zone) or
       goal_applicable(chaos_emeralds_goal(), zone) or
       goal_applicable(super_emeralds_goal(), zone)
@@ -117,6 +121,10 @@ local function zone_item_for(zone)
       return zone_item("Sky Sanctuary Zone")
    end
    return zone_item(zone)
+end
+
+local function has_required_num_big_rings()
+    return big_rings_checked() >= big_rings_to_check()
 end
 
 local function can_check_required_num_big_rings()
@@ -150,9 +158,9 @@ local function can_check_required_num_big_rings()
    return reachable >= big_rings_to_check()
 end
 
-local function can_enter_zone(zone)
+function can_enter_zone(zone)
    if goal_applicable(big_rings_goal(), zone) then
-      return can_check_required_num_big_rings()
+      return has_required_num_big_rings()
    elseif goal_applicable(chaos_emeralds_goal(), zone) then
       -- Assuming Sonic here (and below) is ok because emerald hunt goals mean
       -- that emeralds are in sync across all characters.

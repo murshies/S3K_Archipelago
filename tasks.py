@@ -284,6 +284,9 @@ def poptracker_release(c: Context):
         base_dir / f for f in sorted(os.listdir(base_dir))
         if f.endswith('.yaml') and f != 'types.yaml'
     ]
+    item_yaml_filename = INVOKE_ROOT / 'apworld' / 'items.yaml'
+    item_set = items.ItemSet.from_file(
+        item_yaml_filename, validator=jsonschema.validate)
     manifest = {
         "name": "Sonic 3 & Knuckles Archipelago",
         "game_name": "Sonic 3 & Knuckles",
@@ -343,7 +346,6 @@ def poptracker_release(c: Context):
                 # No completes or bosses or emeralds, skip it.
                 continue
             # Generate the groupings per item type for the tracker layout.
-
             def gen_group_layout(locs, header, max_per_row=5):
                 return {
                     'type': 'group',
@@ -359,14 +361,38 @@ def poptracker_release(c: Context):
                         ]
                     }
                 }
+            def gen_character_unlocks_layout():
+                out = {
+                    'type': 'group',
+                    'header': 'Characters Unlocked',
+                    'content': {
+                        'type': 'itemgrid',
+                        'item_margin': '2,2',
+                        'item_size': 32,
+                        'h_alignment': 'left',
+                    }
+                }
+                rows = []
+                for char in ('Sonic', 'Tails', 'Knuckles'):
+                    item_name = f'{zone} - {char}'
+                    try:
+                        item = item_set.item_with_name(item_name)
+                    except KeyError:
+                        # The character doesn't go to this zone
+                        continue
+                    poptracker_item_id = zone.lower().replace(' ', '_') + '_' + char.lower()  # For example, angel_island_zone_sonic
+                    rows.append(poptracker_item_id)
+                out['content']['rows'] = [rows]
+                return out
             act_locs_layout = gen_group_layout(act_locs, 'Act')
             big_rings_locs_layout = gen_group_layout(big_ring_locs, 'Big Rings')
             item_box_locs_layout = gen_group_layout(item_box_locs, 'Item Boxes')
+            char_unlocks_layout = gen_character_unlocks_layout()
             act_abbrev = abbrev
             if act is not None:
                 act_abbrev = f'{abbrev}{act}'
             if 'Special Stage' not in zone:
-                content = []
+                content = [char_unlocks_layout]
                 if len(act_locs) > 0:
                     content.append(act_locs_layout)
                 if len(big_ring_locs) > 0:

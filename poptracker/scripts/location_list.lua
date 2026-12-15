@@ -13,6 +13,7 @@ local STATE_STYLES = {
 local HIGHLIGHT_COLOR = "#ffd700"
 local NO_NUMBER_BADGE = "\u{25CF}"
 
+ZONE_TO_ZONECHAR_ITEMS = {}
 LOCATION_ITEMS = {}
 
 local highlighted = nil
@@ -68,6 +69,14 @@ function refresh_location_list()
     local refresh_ok, refresh_err = pcall(function()
             for _, entry in pairs(LOCATION_ITEMS) do
                 refresh_entry(entry)
+            end
+            for zone, items in pairs(ZONE_TO_ZONECHAR_ITEMS) do
+                if is_enabled_goal_zone(zone) then
+                    for _, loc in ipairs(items) do
+                        local active = can_enter_zone(zone)
+                        Tracker:FindObjectForCode(loc).Active = can_enter_zone(zone)
+                    end
+                end
             end
     end)
     Tracker.BulkUpdate = false
@@ -148,6 +157,14 @@ local create_ok, create_err = pcall(function()
         for _, loc in ipairs(LOCATIONS) do
             if loc.map ~= nil then
                 create_item(loc)
+            end
+            if ZONE_TO_ZONECHAR_ITEMS[loc.zone] == nil then
+                ZONE_TO_ZONECHAR_ITEMS[loc.zone] = {}
+            end
+            for _, req in ipairs(loc.requirements) do
+                table.insert(
+                    ZONE_TO_ZONECHAR_ITEMS[loc.zone],
+                    zone_char_item(loc.zone, req.char))
             end
         end
 end)

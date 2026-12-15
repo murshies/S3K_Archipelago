@@ -119,6 +119,128 @@ AP_ITEM_CODES = {
     "special_stage_14_knuckles",
 }
 
+-- If any of the keys in this map are received, mark all of the values in the
+-- associated list as active.
+ITEM_CODE_PROPAGATION = {
+    ["angel_island_zone"] = {"angel_island_zone_sonic", "angel_island_zone_tails", "angel_island_zone_knuckles"},
+    ["hydrocity_zone"] = {"hydrocity_zone_sonic", "hydrocity_zone_tails", "hydrocity_zone_knuckles"},
+    ["marble_garden_zone"] = {"marble_garden_zone_sonic", "marble_garden_zone_tails", "marble_garden_zone_knuckles"},
+    ["carnival_night_zone"] = {"carnival_night_zone_sonic", "carnival_night_zone_tails", "carnival_night_zone_knuckles"},
+    ["ice_cap_zone"] = {"ice_cap_zone_sonic", "ice_cap_zone_tails", "ice_cap_zone_knuckles"},
+    ["launch_base_zone"] = {"launch_base_zone_sonic", "launch_base_zone_tails", "launch_base_zone_knuckles"},
+    ["mushroom_hill_zone"] = {"mushroom_hill_zone_sonic", "mushroom_hill_zone_tails", "mushroom_hill_zone_knuckles"},
+    ["flying_battery_zone"] = {"flying_battery_zone_sonic", "flying_battery_zone_tails", "flying_battery_zone_knuckles"},
+    ["sandopolis_zone"] = {"sandopolis_zone_sonic", "sandopolis_zone_tails", "sandopolis_zone_knuckles"},
+    ["lava_reef_zone"] = {"lava_reef_zone_sonic", "lava_reef_zone_tails", "lava_reef_zone_knuckles"},
+    ["hidden_palace_zone"] = {"hidden_palace_zone_sonic", "hidden_palace_zone_tails", "hidden_palace_zone_knuckles"},
+    ["sky_sanctuary_zone"] = {"sky_sanctuary_zone_sonic", "sky_sanctuary_zone_tails"},
+    ["death_egg_zone"] = {"death_egg_zone_sonic", "death_egg_zone_tails"},
+    ["doomsday_zone"] = {"doomsday_zone_sonic"},
+    ["knuckles_sky_sanctuary_zone"] = {"knuckles_sky_sanctuary_zone_knuckles"},
+    ["special_stage_1"] = {"special_stage_1_sonic", "special_stage_1_tails", "special_stage_1_knuckles"},
+    ["special_stage_2"] = {"special_stage_2_sonic", "special_stage_2_tails", "special_stage_2_knuckles"},
+    ["special_stage_3"] = {"special_stage_3_sonic", "special_stage_3_tails", "special_stage_3_knuckles"},
+    ["special_stage_4"] = {"special_stage_4_sonic", "special_stage_4_tails", "special_stage_4_knuckles"},
+    ["special_stage_5"] = {"special_stage_5_sonic", "special_stage_5_tails", "special_stage_5_knuckles"},
+    ["special_stage_6"] = {"special_stage_6_sonic", "special_stage_6_tails", "special_stage_6_knuckles"},
+    ["special_stage_7"] = {"special_stage_7_sonic", "special_stage_7_tails", "special_stage_7_knuckles"},
+    ["special_stage_8"] = {"special_stage_8_sonic", "special_stage_8_tails", "special_stage_8_knuckles"},
+    ["special_stage_9"] = {"special_stage_9_sonic", "special_stage_9_tails", "special_stage_9_knuckles"},
+    ["special_stage_10"] = {"special_stage_10_sonic", "special_stage_10_tails", "special_stage_10_knuckles"},
+    ["special_stage_11"] = {"special_stage_11_sonic", "special_stage_11_tails", "special_stage_11_knuckles"},
+    ["special_stage_12"] = {"special_stage_12_sonic", "special_stage_12_tails", "special_stage_12_knuckles"},
+    ["special_stage_13"] = {"special_stage_13_sonic", "special_stage_13_tails", "special_stage_13_knuckles"},
+    ["special_stage_14"] = {"special_stage_14_sonic", "special_stage_14_tails", "special_stage_14_knuckles"},
+
+    ["char_sonic"] = {
+        "angel_island_zone_sonic",
+        "hydrocity_zone_sonic",
+        "marble_garden_zone_sonic",
+        "carnival_night_zone_sonic",
+        "ice_cap_zone_sonic",
+        "launch_base_zone_sonic",
+        "mushroom_hill_zone_sonic",
+        "flying_battery_zone_sonic",
+        "sandopolis_zone_sonic",
+        "lava_reef_zone_sonic",
+        "hidden_palace_zone_sonic",
+        "sky_sanctuary_zone_sonic",
+        "death_egg_zone_sonic",
+        "doomsday_zone_sonic",
+        "special_stage_1_sonic",
+        "special_stage_2_sonic",
+        "special_stage_3_sonic",
+        "special_stage_4_sonic",
+        "special_stage_5_sonic",
+        "special_stage_6_sonic",
+        "special_stage_7_sonic",
+        "special_stage_8_sonic",
+        "special_stage_9_sonic",
+        "special_stage_10_sonic",
+        "special_stage_11_sonic",
+        "special_stage_12_sonic",
+        "special_stage_13_sonic",
+        "special_stage_14_sonic",
+    },
+    ["char_tails"] = {
+        "angel_island_zone_tails",
+        "hydrocity_zone_tails",
+        "marble_garden_zone_tails",
+        "carnival_night_zone_tails",
+        "ice_cap_zone_tails",
+        "launch_base_zone_tails",
+        "mushroom_hill_zone_tails",
+        "flying_battery_zone_tails",
+        "sandopolis_zone_tails",
+        "lava_reef_zone_tails",
+        "hidden_palace_zone_tails",
+        "sky_sanctuary_zone_tails",
+        "death_egg_zone_tails",
+        "special_stage_1_tails",
+        "special_stage_2_tails",
+        "special_stage_3_tails",
+        "special_stage_4_tails",
+        "special_stage_5_tails",
+        "special_stage_6_tails",
+        "special_stage_7_tails",
+        "special_stage_8_tails",
+        "special_stage_9_tails",
+        "special_stage_10_tails",
+        "special_stage_11_tails",
+        "special_stage_12_tails",
+        "special_stage_13_tails",
+        "special_stage_14_tails",
+    },
+    ["char_knuckles"] = {
+        "angel_island_zone_knuckles",
+        "hydrocity_zone_knuckles",
+        "marble_garden_zone_knuckles",
+        "carnival_night_zone_knuckles",
+        "ice_cap_zone_knuckles",
+        "launch_base_zone_knuckles",
+        "mushroom_hill_zone_knuckles",
+        "flying_battery_zone_knuckles",
+        "sandopolis_zone_knuckles",
+        "lava_reef_zone_knuckles",
+        "hidden_palace_zone_knuckles",
+        "knuckles_sky_sanctuary_zone_knuckles",
+        "special_stage_1_knuckles",
+        "special_stage_2_knuckles",
+        "special_stage_3_knuckles",
+        "special_stage_4_knuckles",
+        "special_stage_5_knuckles",
+        "special_stage_6_knuckles",
+        "special_stage_7_knuckles",
+        "special_stage_8_knuckles",
+        "special_stage_9_knuckles",
+        "special_stage_10_knuckles",
+        "special_stage_11_knuckles",
+        "special_stage_12_knuckles",
+        "special_stage_13_knuckles",
+        "special_stage_14_knuckles",
+    },
+}
+
 -- Index of the last received item that was applied
 local current_index = -1
 
@@ -160,6 +282,13 @@ local function apply_slot_data(slot_data)
     end
     if type(slot_data.logic_difficulty) == "number" then
         Tracker:FindObjectForCode("setting_hard_logic").Active = slot_data.logic_difficulty == 1
+    end
+    for zone, items in pairs(ZONE_TO_ZONECHAR_ITEMS) do
+        if slot_data.zone_unlocks == ZONE_UNLOCKS_ALL_UNLOCKED then
+            for _, loc in ipairs(items) do
+                Tracker:FindObjectForCode(loc).Active = can_enter_zone(zone)
+            end
+        end
     end
 end
 
@@ -224,6 +353,12 @@ local function on_item(index, item_id, item_name, player_number)
     local code = AP_ITEM_CODES[item_id]
     if code == nil then
         return
+    end
+    if ITEM_CODE_PROPAGATION[code] ~= nil then
+        for _, elt in ipairs(ITEM_CODE_PROPAGATION[code]) do
+            local item = Tracker:FindObjectForCode(elt)
+            item.Active = true
+        end
     end
     local item = Tracker:FindObjectForCode(code)
     if item == nil then

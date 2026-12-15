@@ -74,19 +74,19 @@
     {
         "name": "Angel Island Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_angel_island.png",
+        "img": "images/items/char_sonic.png",
         "codes": "angel_island_zone_sonic"
     },
     {
         "name": "Angel Island Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_angel_island.png",
+        "img": "images/items/char_tails.png",
         "codes": "angel_island_zone_tails"
     },
     {
         "name": "Angel Island Zone - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_angel_island.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "angel_island_zone_knuckles"
     },
     {
@@ -98,19 +98,19 @@
     {
         "name": "Hydrocity Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_hydrocity.png",
+        "img": "images/items/char_sonic.png",
         "codes": "hydrocity_zone_sonic"
     },
     {
         "name": "Hydrocity Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_hydrocity.png",
+        "img": "images/items/char_tails.png",
         "codes": "hydrocity_zone_tails"
     },
     {
         "name": "Hydrocity Zone - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_hydrocity.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "hydrocity_zone_knuckles"
     },
     {
@@ -122,19 +122,19 @@
     {
         "name": "Marble Garden Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_marble_garden.png",
+        "img": "images/items/char_sonic.png",
         "codes": "marble_garden_zone_sonic"
     },
     {
         "name": "Marble Garden Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_marble_garden.png",
+        "img": "images/items/char_tails.png",
         "codes": "marble_garden_zone_tails"
     },
     {
         "name": "Marble Garden Zone - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_marble_garden.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "marble_garden_zone_knuckles"
     },
     {
@@ -146,19 +146,19 @@
     {
         "name": "Carnival Night Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_carnival_night.png",
+        "img": "images/items/char_sonic.png",
         "codes": "carnival_night_zone_sonic"
     },
     {
         "name": "Carnival Night Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_carnival_night.png",
+        "img": "images/items/char_tails.png",
         "codes": "carnival_night_zone_tails"
     },
     {
         "name": "Carnival Night Zone - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_carnival_night.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "carnival_night_zone_knuckles"
     },
     {
@@ -170,19 +170,19 @@
     {
         "name": "Ice Cap Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_ice_cap.png",
+        "img": "images/items/char_sonic.png",
         "codes": "ice_cap_zone_sonic"
     },
     {
         "name": "Ice Cap Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_ice_cap.png",
+        "img": "images/items/char_tails.png",
         "codes": "ice_cap_zone_tails"
     },
     {
         "name": "Ice Cap Zone - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_ice_cap.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "ice_cap_zone_knuckles"
     },
     {
@@ -194,19 +194,19 @@
     {
         "name": "Launch Base Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_launch_base.png",
+        "img": "images/items/char_sonic.png",
         "codes": "launch_base_zone_sonic"
     },
     {
         "name": "Launch Base Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_launch_base.png",
+        "img": "images/items/char_tails.png",
         "codes": "launch_base_zone_tails"
     },
     {
         "name": "Launch Base Zone - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_launch_base.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "launch_base_zone_knuckles"
     },
     {
@@ -218,19 +218,19 @@
     {
         "name": "Mushroom Hill Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_mushroom_hill.png",
+        "img": "images/items/char_sonic.png",
         "codes": "mushroom_hill_zone_sonic"
     },
     {
         "name": "Mushroom Hill Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_mushroom_hill.png",
+        "img": "images/items/char_tails.png",
         "codes": "mushroom_hill_zone_tails"
     },
     {
         "name": "Mushroom Hill Zone - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_mushroom_hill.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "mushroom_hill_zone_knuckles"
     },
     {
@@ -242,19 +242,19 @@
     {
         "name": "Flying Battery Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_flying_battery.png",
+        "img": "images/items/char_sonic.png",
         "codes": "flying_battery_zone_sonic"
     },
     {
         "name": "Flying Battery Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_flying_battery.png",
+        "img": "images/items/char_tails.png",
         "codes": "flying_battery_zone_tails"
     },
     {
         "name": "Flying Battery Zone - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_flying_battery.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "flying_battery_zone_knuckles"
     },
     {
@@ -266,19 +266,19 @@
     {
         "name": "Sandopolis Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_sandopolis.png",
+        "img": "images/items/char_sonic.png",
         "codes": "sandopolis_zone_sonic"
     },
     {
         "name": "Sandopolis Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_sandopolis.png",
+        "img": "images/items/char_tails.png",
         "codes": "sandopolis_zone_tails"
     },
     {
         "name": "Sandopolis Zone - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_sandopolis.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "sandopolis_zone_knuckles"
     },
     {
@@ -290,19 +290,19 @@
     {
         "name": "Lava Reef Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_lava_reef.png",
+        "img": "images/items/char_sonic.png",
         "codes": "lava_reef_zone_sonic"
     },
     {
         "name": "Lava Reef Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_lava_reef.png",
+        "img": "images/items/char_tails.png",
         "codes": "lava_reef_zone_tails"
     },
     {
         "name": "Lava Reef Zone - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_lava_reef.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "lava_reef_zone_knuckles"
     },
     {
@@ -314,19 +314,19 @@
     {
         "name": "Hidden Palace Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_hidden_palace.png",
+        "img": "images/items/char_sonic.png",
         "codes": "hidden_palace_zone_sonic"
     },
     {
         "name": "Hidden Palace Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_hidden_palace.png",
+        "img": "images/items/char_tails.png",
         "codes": "hidden_palace_zone_tails"
     },
     {
         "name": "Hidden Palace Zone - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_hidden_palace.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "hidden_palace_zone_knuckles"
     },
     {
@@ -338,19 +338,19 @@
     {
         "name": "Sky Sanctuary Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_sky_sanctuary.png",
+        "img": "images/items/char_sonic.png",
         "codes": "sky_sanctuary_zone_sonic"
     },
     {
         "name": "Sky Sanctuary Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_sky_sanctuary.png",
+        "img": "images/items/char_tails.png",
         "codes": "sky_sanctuary_zone_tails"
     },
     {
         "name": "Knuckles Sky Sanctuary Zone - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_sky_sanctuary.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "knuckles_sky_sanctuary_zone_knuckles"
     },
     {
@@ -362,13 +362,13 @@
     {
         "name": "Death Egg Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_death_egg.png",
+        "img": "images/items/char_sonic.png",
         "codes": "death_egg_zone_sonic"
     },
     {
         "name": "Death Egg Zone - Tails",
         "type": "toggle",
-        "img": "images/items/zone_death_egg.png",
+        "img": "images/items/char_tails.png",
         "codes": "death_egg_zone_tails"
     },
     {
@@ -380,7 +380,7 @@
     {
         "name": "Doomsday Zone - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_doomsday.png",
+        "img": "images/items/char_sonic.png",
         "codes": "doomsday_zone_sonic"
     },
     {
@@ -392,19 +392,19 @@
     {
         "name": "Special Stage 1 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_1.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_1_sonic"
     },
     {
         "name": "Special Stage 1 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_1.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_1_tails"
     },
     {
         "name": "Special Stage 1 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_1.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_1_knuckles"
     },
     {
@@ -416,19 +416,19 @@
     {
         "name": "Special Stage 2 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_2.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_2_sonic"
     },
     {
         "name": "Special Stage 2 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_2.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_2_tails"
     },
     {
         "name": "Special Stage 2 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_2.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_2_knuckles"
     },
     {
@@ -440,19 +440,19 @@
     {
         "name": "Special Stage 3 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_3.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_3_sonic"
     },
     {
         "name": "Special Stage 3 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_3.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_3_tails"
     },
     {
         "name": "Special Stage 3 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_3.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_3_knuckles"
     },
     {
@@ -464,19 +464,19 @@
     {
         "name": "Special Stage 4 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_4.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_4_sonic"
     },
     {
         "name": "Special Stage 4 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_4.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_4_tails"
     },
     {
         "name": "Special Stage 4 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_4.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_4_knuckles"
     },
     {
@@ -488,19 +488,19 @@
     {
         "name": "Special Stage 5 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_5.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_5_sonic"
     },
     {
         "name": "Special Stage 5 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_5.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_5_tails"
     },
     {
         "name": "Special Stage 5 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_5.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_5_knuckles"
     },
     {
@@ -512,19 +512,19 @@
     {
         "name": "Special Stage 6 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_6.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_6_sonic"
     },
     {
         "name": "Special Stage 6 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_6.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_6_tails"
     },
     {
         "name": "Special Stage 6 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_6.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_6_knuckles"
     },
     {
@@ -536,19 +536,19 @@
     {
         "name": "Special Stage 7 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_7.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_7_sonic"
     },
     {
         "name": "Special Stage 7 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_7.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_7_tails"
     },
     {
         "name": "Special Stage 7 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_7.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_7_knuckles"
     },
     {
@@ -560,19 +560,19 @@
     {
         "name": "Special Stage 8 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_8.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_8_sonic"
     },
     {
         "name": "Special Stage 8 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_8.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_8_tails"
     },
     {
         "name": "Special Stage 8 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_8.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_8_knuckles"
     },
     {
@@ -584,19 +584,19 @@
     {
         "name": "Special Stage 9 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_9.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_9_sonic"
     },
     {
         "name": "Special Stage 9 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_9.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_9_tails"
     },
     {
         "name": "Special Stage 9 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_9.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_9_knuckles"
     },
     {
@@ -608,19 +608,19 @@
     {
         "name": "Special Stage 10 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_10.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_10_sonic"
     },
     {
         "name": "Special Stage 10 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_10.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_10_tails"
     },
     {
         "name": "Special Stage 10 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_10.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_10_knuckles"
     },
     {
@@ -632,19 +632,19 @@
     {
         "name": "Special Stage 11 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_11.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_11_sonic"
     },
     {
         "name": "Special Stage 11 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_11.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_11_tails"
     },
     {
         "name": "Special Stage 11 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_11.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_11_knuckles"
     },
     {
@@ -656,19 +656,19 @@
     {
         "name": "Special Stage 12 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_12.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_12_sonic"
     },
     {
         "name": "Special Stage 12 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_12.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_12_tails"
     },
     {
         "name": "Special Stage 12 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_12.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_12_knuckles"
     },
     {
@@ -680,19 +680,19 @@
     {
         "name": "Special Stage 13 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_13.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_13_sonic"
     },
     {
         "name": "Special Stage 13 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_13.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_13_tails"
     },
     {
         "name": "Special Stage 13 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_13.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_13_knuckles"
     },
     {
@@ -704,19 +704,19 @@
     {
         "name": "Special Stage 14 - Sonic",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_14.png",
+        "img": "images/items/char_sonic.png",
         "codes": "special_stage_14_sonic"
     },
     {
         "name": "Special Stage 14 - Tails",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_14.png",
+        "img": "images/items/char_tails.png",
         "codes": "special_stage_14_tails"
     },
     {
         "name": "Special Stage 14 - Knuckles",
         "type": "toggle",
-        "img": "images/items/zone_special_stage_14.png",
+        "img": "images/items/char_knuckles.png",
         "codes": "special_stage_14_knuckles"
     },
     {

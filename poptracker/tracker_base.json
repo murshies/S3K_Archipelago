@@ -11,20 +11,22 @@
                     {
                         "type": "itemgrid",
                         "item_margin": "2,2",
-                        "item_size": 28,
+                        "item_size": 48,
                         "h_alignment": "left",
                         "rows": [
                             [
-                                "char_sonic",
-                                "char_tails",
-                                "char_knuckles",
                                 "chaos_emerald",
-                                "master_emerald",
                                 "master_emerald_shard",
                                 "big_rings_checked",
                                 "progressive_super_state_sonic",
                                 "progressive_super_state_tails",
-                                "progressive_super_state_knuckles"
+                                "progressive_super_state_knuckles",
+                                "setting_zone_unlocks_all",
+                                "setting_big_rings_goal_none",
+                                "setting_chaos_emeralds_goal_none",
+                                "setting_super_emeralds_goal_none",
+                                "setting_big_rings_to_check",
+                                "setting_hard_logic"
                             ]
                         ]
                     },
@@ -51,23 +53,6 @@
                                     "content": [
                                         {
                                             "type": "group",
-                                            "header": "Characters",
-                                            "content": {
-                                                "type": "itemgrid",
-                                                "item_margin": "2,2",
-                                                "item_size": 48,
-                                                "h_alignment": "left",
-                                                "rows": [
-                                                    [
-                                                        "char_sonic",
-                                                        "char_tails",
-                                                        "char_knuckles"
-                                                    ]
-                                                ]
-                                            }
-                                        },
-                                        {
-                                            "type": "group",
                                             "header": "Emeralds & Goal",
                                             "content": {
                                                 "type": "itemgrid",
@@ -77,7 +62,6 @@
                                                 "rows": [
                                                     [
                                                         "chaos_emerald",
-                                                        "master_emerald",
                                                         "master_emerald_shard",
                                                         "big_rings_checked"
                                                     ]
@@ -97,66 +81,6 @@
                                                         "progressive_super_state_sonic",
                                                         "progressive_super_state_tails",
                                                         "progressive_super_state_knuckles"
-                                                    ]
-                                                ]
-                                            }
-                                        },
-                                        {
-                                            "type": "group",
-                                            "header": "Zone Unlocks (zones only)",
-                                            "content": {
-                                                "type": "itemgrid",
-                                                "item_margin": "2,2",
-                                                "item_size": 40,
-                                                "h_alignment": "left",
-                                                "rows": [
-                                                    [
-                                                        "angel_island_zone",
-                                                        "hydrocity_zone",
-                                                        "marble_garden_zone",
-                                                        "carnival_night_zone",
-                                                        "ice_cap_zone",
-                                                        "launch_base_zone",
-                                                        "mushroom_hill_zone",
-                                                        "flying_battery_zone"
-                                                    ],
-                                                    [
-                                                        "sandopolis_zone",
-                                                        "lava_reef_zone",
-                                                        "hidden_palace_zone",
-                                                        "sky_sanctuary_zone",
-                                                        "death_egg_zone",
-                                                        "doomsday_zone"
-                                                    ]
-                                                ]
-                                            }
-                                        },
-                                        {
-                                            "type": "group",
-                                            "header": "Special Stage Unlocks (zones only)",
-                                            "content": {
-                                                "type": "itemgrid",
-                                                "item_margin": "2,2",
-                                                "item_size": 40,
-                                                "h_alignment": "left",
-                                                "rows": [
-                                                    [
-                                                        "special_stage_1",
-                                                        "special_stage_2",
-                                                        "special_stage_3",
-                                                        "special_stage_4",
-                                                        "special_stage_5",
-                                                        "special_stage_6",
-                                                        "special_stage_7"
-                                                    ],
-                                                    [
-                                                        "special_stage_8",
-                                                        "special_stage_9",
-                                                        "special_stage_10",
-                                                        "special_stage_11",
-                                                        "special_stage_12",
-                                                        "special_stage_13",
-                                                        "special_stage_14"
                                                     ]
                                                 ]
                                             }
@@ -185,163 +109,600 @@
                                 },
                                 {
                                     "type": "group",
-                                    "header": "Zone Unlocks (per character)",
+                                    "header": "Zone Unlocks",
                                     "content": {
                                         "type": "array",
                                         "orientation": "horizontal",
-                                        "v_alignment": "top",
                                         "content": [
                                             {
-                                                "type": "itemgrid",
-                                                "item_margin": "2,2",
-                                                "item_size": 32,
-                                                "h_alignment": "left",
-                                                "rows": [
-                                                    [
-                                                        "angel_island_zone_sonic",
-                                                        "angel_island_zone_tails",
-                                                        "angel_island_zone_knuckles"
-                                                    ],
-                                                    [
-                                                        "marble_garden_zone_sonic",
-                                                        "marble_garden_zone_tails",
-                                                        "marble_garden_zone_knuckles"
-                                                    ],
-                                                    [
-                                                        "ice_cap_zone_sonic",
-                                                        "ice_cap_zone_tails",
-                                                        "ice_cap_zone_knuckles"
-                                                    ],
-                                                    [
-                                                        "mushroom_hill_zone_sonic",
-                                                        "mushroom_hill_zone_tails",
-                                                        "mushroom_hill_zone_knuckles"
-                                                    ],
-                                                    [
-                                                        "sandopolis_zone_sonic",
-                                                        "sandopolis_zone_tails",
-                                                        "sandopolis_zone_knuckles"
-                                                    ],
-                                                    [
-                                                        "hidden_palace_zone_sonic",
-                                                        "hidden_palace_zone_tails",
-                                                        "hidden_palace_zone_knuckles"
-                                                    ],
-                                                    [
-                                                        "knuckles_sky_sanctuary_zone_knuckles",
-                                                        "doomsday_zone_sonic"
-                                                    ],
-                                                    [
-                                                        "special_stage_2_sonic",
-                                                        "special_stage_2_tails",
-                                                        "special_stage_2_knuckles"
-                                                    ],
-                                                    [
-                                                        "special_stage_4_sonic",
-                                                        "special_stage_4_tails",
-                                                        "special_stage_4_knuckles"
-                                                    ],
-                                                    [
-                                                        "special_stage_6_sonic",
-                                                        "special_stage_6_tails",
-                                                        "special_stage_6_knuckles"
-                                                    ],
-                                                    [
-                                                        "special_stage_8_sonic",
-                                                        "special_stage_8_tails",
-                                                        "special_stage_8_knuckles"
-                                                    ],
-                                                    [
-                                                        "special_stage_10_sonic",
-                                                        "special_stage_10_tails",
-                                                        "special_stage_10_knuckles"
-                                                    ],
-                                                    [
-                                                        "special_stage_12_sonic",
-                                                        "special_stage_12_tails",
-                                                        "special_stage_12_knuckles"
-                                                    ],
-                                                    [
-                                                        "special_stage_14_sonic",
-                                                        "special_stage_14_tails",
-                                                        "special_stage_14_knuckles"
-                                                    ]
+                                                "type": "array",
+                                                "orientation": "vertical",
+                                                "content": [
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Angel Island Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "angel_island_zone_sonic",
+                                                                    "angel_island_zone_tails",
+                                                                    "angel_island_zone_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Marble Garden Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "marble_garden_zone_sonic",
+                                                                    "marble_garden_zone_tails",
+                                                                    "marble_garden_zone_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Ice Cap Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "ice_cap_zone_sonic",
+                                                                    "ice_cap_zone_tails",
+                                                                    "ice_cap_zone_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Mushroom Hill Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "mushroom_hill_zone_sonic",
+                                                                    "mushroom_hill_zone_tails",
+                                                                    "mushroom_hill_zone_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Sandopolis Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "sandopolis_zone_sonic",
+                                                                    "sandopolis_zone_tails",
+                                                                    "sandopolis_zone_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Hidden Palace Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "hidden_palace_zone_sonic",
+                                                                    "hidden_palace_zone_tails",
+                                                                    "hidden_palace_zone_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Death Egg Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "death_egg_zone_sonic",
+                                                                    "death_egg_zone_tails"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    }
                                                 ]
                                             },
                                             {
-                                                "type": "itemgrid",
-                                                "item_margin": "2,2",
-                                                "item_size": 32,
-                                                "h_alignment": "left",
-                                                "rows": [
-                                                    [
-                                                        "hydrocity_zone_sonic",
-                                                        "hydrocity_zone_tails",
-                                                        "hydrocity_zone_knuckles"
-                                                    ],
-                                                    [
-                                                        "carnival_night_zone_sonic",
-                                                        "carnival_night_zone_tails",
-                                                        "carnival_night_zone_knuckles"
-                                                    ],
-                                                    [
-                                                        "launch_base_zone_sonic",
-                                                        "launch_base_zone_tails",
-                                                        "launch_base_zone_knuckles"
-                                                    ],
-                                                    [
-                                                        "flying_battery_zone_sonic",
-                                                        "flying_battery_zone_tails",
-                                                        "flying_battery_zone_knuckles"
-                                                    ],
-                                                    [
-                                                        "lava_reef_zone_sonic",
-                                                        "lava_reef_zone_tails",
-                                                        "lava_reef_zone_knuckles"
-                                                    ],
-                                                    [
-                                                        "sky_sanctuary_zone_sonic",
-                                                        "sky_sanctuary_zone_tails"
-                                                    ],
-                                                    [
-                                                        "death_egg_zone_sonic",
-                                                        "death_egg_zone_tails"
-                                                    ],
-                                                    [
-                                                        "special_stage_1_sonic",
-                                                        "special_stage_1_tails",
-                                                        "special_stage_1_knuckles"
-                                                    ],
-                                                    [
-                                                        "special_stage_3_sonic",
-                                                        "special_stage_3_tails",
-                                                        "special_stage_3_knuckles"
-                                                    ],
-                                                    [
-                                                        "special_stage_5_sonic",
-                                                        "special_stage_5_tails",
-                                                        "special_stage_5_knuckles"
-                                                    ],
-                                                    [
-                                                        "special_stage_7_sonic",
-                                                        "special_stage_7_tails",
-                                                        "special_stage_7_knuckles"
-                                                    ],
-                                                    [
-                                                        "special_stage_9_sonic",
-                                                        "special_stage_9_tails",
-                                                        "special_stage_9_knuckles"
-                                                    ],
-                                                    [
-                                                        "special_stage_11_sonic",
-                                                        "special_stage_11_tails",
-                                                        "special_stage_11_knuckles"
-                                                    ],
-                                                    [
-                                                        "special_stage_13_sonic",
-                                                        "special_stage_13_tails",
-                                                        "special_stage_13_knuckles"
-                                                    ]
+                                                "type": "array",
+                                                "orienation": "vertical",
+                                                "content": [
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Hydrocity Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "hydrocity_zone_sonic",
+                                                                    "hydrocity_zone_tails",
+                                                                    "hydrocity_zone_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Carnival Night Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "carnival_night_zone_sonic",
+                                                                    "carnival_night_zone_tails",
+                                                                    "carnival_night_zone_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Launch Base Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "launch_base_zone_sonic",
+                                                                    "launch_base_zone_tails",
+                                                                    "launch_base_zone_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Flying Battery Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "flying_battery_zone_sonic",
+                                                                    "flying_battery_zone_tails",
+                                                                    "flying_battery_zone_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Lava Reef Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "lava_reef_zone_sonic",
+                                                                    "lava_reef_zone_tails",
+                                                                    "lava_reef_zone_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Sky Sanctuary Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "sky_sanctuary_zone_sonic",
+                                                                    "sky_sanctuary_zone_tails",
+                                                                    "knuckles_sky_sanctuary_zone_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Doomsday Zone",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "doomsday_zone_sonic"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                },
+                                {
+                                    "type": "group",
+                                    "header": "Special Stage Unlocks",
+                                    "content": {
+                                        "type": "array",
+                                        "orientation": "horizontal",
+                                        "content": [
+                                            {
+                                                "type": "array",
+                                                "orientation": "vertical",
+                                                "content": [
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 1",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_1_sonic",
+                                                                    "special_stage_1_tails",
+                                                                    "special_stage_1_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 3",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_3_sonic",
+                                                                    "special_stage_3_tails",
+                                                                    "special_stage_3_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 5",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_5_sonic",
+                                                                    "special_stage_5_tails",
+                                                                    "special_stage_5_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 7",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_7_sonic",
+                                                                    "special_stage_7_tails",
+                                                                    "special_stage_7_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 9",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_9_sonic",
+                                                                    "special_stage_9_tails",
+                                                                    "special_stage_9_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 11",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_11_sonic",
+                                                                    "special_stage_11_tails",
+                                                                    "special_stage_11_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 13",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_13_sonic",
+                                                                    "special_stage_13_tails",
+                                                                    "special_stage_13_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "type": "array",
+                                                "orientation": "vertical",
+                                                "content": [
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 2",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_2_sonic",
+                                                                    "special_stage_2_tails",
+                                                                    "special_stage_2_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 4",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_4_sonic",
+                                                                    "special_stage_4_tails",
+                                                                    "special_stage_4_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 6",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_6_sonic",
+                                                                    "special_stage_6_tails",
+                                                                    "special_stage_6_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 8",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_8_sonic",
+                                                                    "special_stage_8_tails",
+                                                                    "special_stage_8_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 10",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_10_sonic",
+                                                                    "special_stage_10_tails",
+                                                                    "special_stage_10_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 12",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_12_sonic",
+                                                                    "special_stage_12_tails",
+                                                                    "special_stage_12_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "type": "group",
+                                                        "header": "Special Stage 14",
+                                                        "content": {
+                                                            "type": "array",
+                                                            "orientation": "horizontal",
+                                                            "v_alignment": "top",
+                                                            "content": {
+                                                                "type": "itemgrid",
+                                                                "item_margin": "2,2",
+                                                                "item_size": 32,
+                                                                "h_alignment": "left",
+                                                                "rows": [[
+                                                                    "special_stage_14_sonic",
+                                                                    "special_stage_14_tails",
+                                                                    "special_stage_14_knuckles"
+                                                                ]]
+                                                            }
+                                                        }
+                                                    }
                                                 ]
                                             }
                                         ]

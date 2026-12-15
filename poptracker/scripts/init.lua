@@ -1,7 +1,4 @@
 require "structure"
-
-Tracker:AddItems("items.json")
-
 require "logic"
 require "location_list"
 
@@ -49,7 +46,6 @@ LOCATION_FILES = {
     "locations/ss14.json",
 }
 
-Tracker:AddMaps("maps.json")
 for _, file in ipairs(LOCATION_FILES) do
     Tracker:AddLocations(file)
 end
