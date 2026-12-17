@@ -192,7 +192,7 @@ class S3KWorld(World):
             'big_rings_to_check',
             'death_link',
             'logic_difficulty',
-            'enable_super_music',
+            'enable_invincibility_music',
         )
 
     def hyper_state_available(self) -> bool:

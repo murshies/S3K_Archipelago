@@ -126,12 +126,13 @@ class TrapWeightPercentage(Range):
     range_end = 100
 
 
-class SuperMusicEnabled(Toggle):
+class InvincibilityMusicEnabled(Toggle):
     """
-    When set, play the invincibility music while transformed into a super
-    state. This is true by default to match how the game normally works.
+    When set, play the invincibility music when getting an invincibility item
+    box or while in super state. This is true by default to match how the game
+    normally works.
     """
-    display_name = 'Enable Super Music'
+    display_name = 'Enable Invincibility Music'
     default = True
 
 
@@ -236,7 +237,7 @@ s3k_option_groups = [
         TrapsEnabled,
     ]),
     OptionGroup('Quality of Life', [
-        SuperMusicEnabled,
+        InvincibilityMusicEnabled,
     ]),
     OptionGroup('Location Options', [
         BossLocations,
@@ -268,7 +269,7 @@ class S3KOptions(PerGameCommonOptions):
     traps_enabled: TrapsEnabled
     trap_weight_percentage: TrapWeightPercentage
 
-    enable_super_music: SuperMusicEnabled
+    enable_invincibility_music: InvincibilityMusicEnabled
 
     enable_boss_locations: BossLocations
     enable_big_ring_locations: BigRingLocations

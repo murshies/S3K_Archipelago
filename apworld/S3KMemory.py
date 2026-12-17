@@ -42,7 +42,7 @@ sonic_save_file = MemObject(0xE6AC, 10, MEM_RAM)
 tails_save_file = MemObject(0xE6B6, 10, MEM_RAM)
 knuckles_save_file = MemObject(0xE6C0, 10, MEM_RAM)
 game_mode = MemObject(0xF600, 1, MEM_RAM)
-super_music_disabled = MemObject(0xF601, 1, MEM_RAM)
+invincibility_music_disabled = MemObject(0xF601, 1, MEM_RAM)
 current_zone = MemObject(0xFE10, 1, MEM_RAM)
 act_number = MemObject(0xFE11, 1, MEM_RAM)
 
