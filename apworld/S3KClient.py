@@ -548,6 +548,13 @@ class S3KClient(BizHawkClient):
                 S3KMemory.SaveFileCharacter.KNUCKLES,
             )
         ]
+        enable_super_music = ctx.slot_data.get("enable_super_music", True)
+        logger.info(f"slot_data = {ctx.slot_data}")
+        logger.info(f"enable_super_music = {enable_super_music}")
+        if enable_super_music:
+            super_music_disabled_payload = [0]
+        else:
+            super_music_disabled_payload = [1]
         payload = [
             (S3KMemory.level_unlocks.address,
              list(save_state.level_unlock_bytes),
@@ -556,6 +563,9 @@ class S3KClient(BizHawkClient):
              [byte for save_file in save_files for byte in save_file.data],
              S3KMemory.save_files.location),
             (S3KMemory.save_flag.address, [1, 0], S3KMemory.save_flag.location),
+            (S3KMemory.super_music_disabled.address,
+             super_music_disabled_payload,
+             S3KMemory.super_music_disabled.location),
         ]
         logger.debug("Initializing save files")
         await bizhawk.write(ctx.bizhawk_ctx, payload)

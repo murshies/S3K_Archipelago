@@ -126,6 +126,15 @@ class TrapWeightPercentage(Range):
     range_end = 100
 
 
+class SuperMusicEnabled(Toggle):
+    """
+    When set, play the invincibility music while transformed into a super
+    state. This is true by default to match how the game normally works.
+    """
+    display_name = 'Enable Super Music'
+    default = True
+
+
 class BossLocations(Toggle):
     """
     Determines whether or not defeating bosses, including minibosses, grants an
@@ -226,6 +235,9 @@ s3k_option_groups = [
         ZoneUnlocks,
         TrapsEnabled,
     ]),
+    OptionGroup('Quality of Life', [
+        SuperMusicEnabled,
+    ]),
     OptionGroup('Location Options', [
         BossLocations,
         BigRingLocations,
@@ -255,6 +267,8 @@ class S3KOptions(PerGameCommonOptions):
     zone_unlocks: ZoneUnlocks
     traps_enabled: TrapsEnabled
     trap_weight_percentage: TrapWeightPercentage
+
+    enable_super_music: SuperMusicEnabled
 
     enable_boss_locations: BossLocations
     enable_big_ring_locations: BigRingLocations
