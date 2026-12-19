@@ -574,9 +574,6 @@ class S3KClient(BizHawkClient):
              [byte for save_file in save_files for byte in save_file.data],
              S3KMemory.save_files.location),
             (S3KMemory.save_flag.address, [1, 0], S3KMemory.save_flag.location),
-            (S3KMemory.invincibility_music_disabled.address,
-             invincibility_music_disabled_payload,
-             S3KMemory.invincibility_music_disabled.location),
         ]
         logger.debug("Initializing save files")
         await bizhawk.write(ctx.bizhawk_ctx, payload)
