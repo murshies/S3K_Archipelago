@@ -529,8 +529,6 @@ class S3KClient(BizHawkClient):
         enable_invincibility_music = ctx.slot_data.get("enable_invincibility_music", True)
         invincibility_initialized = (invincibility_byte == b"\x00") == enable_invincibility_music
         if not invincibility_initialized:
-            logger.info(f"slot_data = {ctx.slot_data}")
-            logger.info(f"enable_invincibility_music = {enable_invincibility_music}")
             if enable_invincibility_music:
                 invincibility_music_disabled_payload = [0]
             else:
@@ -540,7 +538,7 @@ class S3KClient(BizHawkClient):
                  invincibility_music_disabled_payload,
                  S3KMemory.invincibility_music_disabled.location),
             ]
-            logger.debug("Initializing invincibility setting")
+            logger.debug("Disabling invincibility music")
             await bizhawk.write(ctx.bizhawk_ctx, payload)
 
         # If any bitmasks have been written with values, we are initialized.
