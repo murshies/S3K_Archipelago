@@ -80,6 +80,11 @@
                     "minimum": 0,
                     "maximum": 100
                 },
+                "enable_invincibility_music": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "When set, play the invincibility music when getting an invincibility item box or while in super state. This is true by default to match how the game normally works."
+                },
                 "enable_boss_locations": {
                     "type": "boolean",
                     "default": false,
