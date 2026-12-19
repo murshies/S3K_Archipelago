@@ -512,18 +512,36 @@ class S3KClient(BizHawkClient):
         # meaning that the game has initialized that memory location, but the
         # bitmasks are completely clear, that means that this client has not
         # set any save data. If that's the case, initialize.
-        integrity, sonic_bitmask, tails_bitmask, knuckles_bitmask = await bizhawk.read(
+        integrity, sonic_bitmask, tails_bitmask, knuckles_bitmask, invincibility_byte = await bizhawk.read(
             ctx.bizhawk_ctx,
             [S3KMemory.lvl_bitmask_integrity,
              S3KMemory.sonic_lvl_bitmask,
              S3KMemory.tails_lvl_bitmask,
-             S3KMemory.knuckles_lvl_bitmask])
+             S3KMemory.knuckles_lvl_bitmask,
+             S3KMemory.invincibility_music_disabled])
 
         if integrity != b"\x41\x50":
             # If the game somehow hasn't set the integrity value by this point,
             # defer initialization.
             logger.debug(f"Level bitmask integrity word not set yet (found {integrity})")
             return False
+
+        enable_invincibility_music = ctx.slot_data.get("enable_invincibility_music", True)
+        invincibility_initialized = (invincibility_byte == b"\x00") == enable_invincibility_music
+        if not invincibility_initialized:
+            logger.info(f"slot_data = {ctx.slot_data}")
+            logger.info(f"enable_invincibility_music = {enable_invincibility_music}")
+            if enable_invincibility_music:
+                invincibility_music_disabled_payload = [0]
+            else:
+                invincibility_music_disabled_payload = [1]
+            payload = [
+                (S3KMemory.invincibility_music_disabled.address,
+                 invincibility_music_disabled_payload,
+                 S3KMemory.invincibility_music_disabled.location),
+            ]
+            logger.debug("Initializing invincibility setting")
+            await bizhawk.write(ctx.bizhawk_ctx, payload)
 
         # If any bitmasks have been written with values, we are initialized.
         if sonic_bitmask != b"\x00\x00\x00\x00":
@@ -548,13 +566,6 @@ class S3KClient(BizHawkClient):
                 S3KMemory.SaveFileCharacter.KNUCKLES,
             )
         ]
-        enable_invincibility_music = ctx.slot_data.get("enable_invincibility_music", True)
-        logger.info(f"slot_data = {ctx.slot_data}")
-        logger.info(f"enable_invincibility_music = {enable_invincibility_music}")
-        if enable_invincibility_music:
-            invincibility_music_disabled_payload = [0]
-        else:
-            invincibility_music_disabled_payload = [1]
         payload = [
             (S3KMemory.level_unlocks.address,
              list(save_state.level_unlock_bytes),
