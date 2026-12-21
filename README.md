@@ -6,7 +6,7 @@ This repo contains the code/assets for playing Sonic 3 & Knuckles in [Archipelag
 
 In order to play this game in Archipelago, you must have:
 
-1. The apworld installed from the releases page linked above
+1. The apworld from the releases page linked above
 2. A legally obtained Sonic 3 & Knuckles ROM
 3. The [BizHawk emulator](https://bizhawk.org/). This game was tested with version 2.10, but other versions will likely work since this game doesn't require any special emulator settings.
 
@@ -16,6 +16,25 @@ Sonic 3 & Knuckles has been re-released several times; any release which contain
 2. From SEGA Mega Drive & Genesis Classics on Steam. Unfortunately, Sonic 3 & Knuckles has been delisted from Steam, but if you purchased it through this game while it was available, you can still get the ROM from it. To find the ROM, right click on SEGA Mega Drive & Genesis Classics in your library, and under the "Manage" menu, click on "Browse local files". This should open a folder in the file explorer. Go into the "uncompressed ROMs" folder. If you have it, the ROM is called `Sonic_Knuckles_wSonic3.bin`. You can either point the Archipelago client directly to this file when opening your patch file, or copy it somewhere else and use it from there. Note that this method should work even for fresh installs of SEGA Mega Drive & Genesis Classics, so long as you purchased Sonic 3 & Knuckles through it at some point.
 
 The Sonic 3 & Knuckles ROM is just the Sonic & Knuckles ROM with the Sonic 3 ROM appended to the end (the order **does** matter). If you have the individual ROMs, you can concatenate the files to get the ROM needed for this randomizer. For Windows, there is a convenience batch script in this repo, [CombineROMs.bat](./CombineROMs.bat), which will prompt you for the two separate ROMs and combine them in the right order for you. It will output the combined ROM as `S3K.md` in whichever folder you put the batch script. After downloading the script, double click it to run it.
+
+# Game Setup
+
+At a minimum, you will have to install the BizHawk emulator and Archipelago itself to play the game. The download for BizHawk can be found on their [website](https://bizhawk.org/), while the Archipelago installer can be found from their [GitHub releases](https://github.com/ArchipelagoMW/Archipelago/releases) page. BizHawk is downloaded in the form of an archive file, either a zip or tar.gz depending on your platform. Extract the archive to a folder of your choosing. For Archipelago, run the installer or put the files in a location of your choosing, depending on your platform.
+
+To install the apworld, open the Archipelago Launcher and click Open on the "Install APWorld" option. This will open a prompt to select the Sonic 3 & Knuckles apworld file. Alternatively, you can add it directly to the custom_worlds folder. The Archipelago Launcher has a "Browse Files" option which will tell you where Archipelago is installed.
+
+This apworld uses the generic BizHawk Lua connector which comes with Archipelago. If you are generating a game, add your player YAML file to the Players folder under the Archipelago install. You can use the [example file](apworld/example.yaml) as a starting point. In the Archipelago Launcher, use the "Generate" option to make a new game. This will generate a zip file under the output folder in your Archipelago installation, which you can upload to the main Archipelago server [here](https://archipelago.gg/uploads), or host locally yourself through the Archipelago Launcher.
+
+Generating a game also generates a patch file for Sonic 3 & Knuckles, which is used in combination with the Sonic 3 & Knuckles ROM. The Archipelago website will give you the option to download the patch, which should have the file extention aps3k. Alternatively, if you are running the multiworld server locally, you can extract the generated zip file to get it. This file needs to be opened with the Archipelago Launcher, which can be done in two ways:
+
+1. Open the Archipelago Launcher first, and then select the "Open Patch" option
+2. Right click the aps3k file, select "Open With", and select the Archipelago Launcher that way
+
+If this is the first time you are playing Sonic 3 & Knuckles in Archipelago, the launcher should then prompt you for your ROM file. Select it, and Archipelago should launch the patched game in BizHawk. It may also prompt you for the location of BizHawk. Select the EmuHawk exectuable from your extracted BizHawk installation. On subsequent playthroughs, Archipelago should automatically select your ROM and BizHawk emulator. Once the game launches, you should see a text client alongside the game. You will need to connect the text client; when it prompts you for the slot name, enter the name from your player YAML file. It will also prompt for a password; if your game has not enabled passwords, you can leave this blank. The text client keeps the game connected to the Archipelago server, and shows the items that are found in your game as well as any other games that are a part of the multiworld.
+
+# PopTracker Setup
+
+This game also includes a PopTracker pack, which can optionally be used to see information such as locations have been checked, which ones are in logic, and progress towards each of the enabled goals. If you don't have it already, download and install PopTracker from [their website](https://poptracker.github.io/). To install the Sonic 3 & Knuckles PopTracker pack, download it from this repo's releases page, open up PopTracker, and drag the zip file onto the PopTracker window. PopTracker has Archipelago support built in; to connect it to your game, click on the "AP" icon at the top of the screen, and put in the same connection details used to connect the game to the server.
 
 # How This Randomizer Works
 
