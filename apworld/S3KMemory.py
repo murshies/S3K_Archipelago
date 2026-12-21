@@ -103,9 +103,9 @@ def respawn_table_writes(data: bytes, start_index: int,
 # disassembly. Item boxes and big rings use their index in the object respawn
 # table, which never has the highest bit set.
 LOC_ACT_COMPLETE: int = 0x8000
-LOC_BOSS: int = 0x8001
-LOC_SSZ_MECHA_SONIC_1: int = 0x8002
-LOC_SSZ_MECHA_SONIC_2: int = 0x8003
+LOC_BOSS: int = 0x8010
+LOC_SSZ_MECHA_SONIC_1: int = 0x8011
+LOC_SSZ_MECHA_SONIC_2: int = 0x8012
 LOC_SS_EMERALD: int = 0x8100  # + special stage number (0-13)
 LOC_SS_PERFECT: int = 0x8200  # + special stage number (0-13)
 NUM_SPECIAL_STAGES: int = 14
@@ -406,19 +406,22 @@ class LocationBufferEntry:
             self,
             loc: locations.Location,
             ts: locations.LocationTypeSet,
+            slot_data: dict[str, typing.Any],
     ) -> bool:
         # We have to handle a few special cases:
-        if self.obj_id >= 0x8100 and self.obj_id < 0x8200:
-            special_stage_num = self.obj_id - 0x8100 + 1
+        obj_id = self.obj_id
+
+        if obj_id >= 0x8100 and obj_id < 0x8200:
+            special_stage_num = obj_id - 0x8100 + 1
             return (
                 loc.zone == f'Special Stage {special_stage_num}' and
-                self.obj_id == loc.obj_id
+                obj_id == loc.obj_id
             )
-        elif self.obj_id >= 0x8200 and self.obj_id < 0x8300:
-            special_stage_num = self.obj_id - 0x8200 + 1
+        elif obj_id >= 0x8200 and obj_id < 0x8300:
+            special_stage_num = obj_id - 0x8200 + 1
             return (
                 loc.zone == f'Special Stage {special_stage_num}' and
-                self.obj_id == loc.obj_id
+                obj_id == loc.obj_id
             )
 
         try:
@@ -426,15 +429,32 @@ class LocationBufferEntry:
         except ValueError:
             return False
 
+        if obj_id >= 0x8000 and obj_id < 0x8010:
+            # This is an act completion. The game will always send the object
+            # id specific to the character who completed the act, so the client
+            # needs to translate it to the generic act complete if
+            # per-character act completions are not enabled, or this is a goal
+            # zone, which always uses the generic act completion location.
+            if not slot_data.get("enable_act_completions_per_character"):
+                obj_id = 0x8000
+            else:
+                for goal in ("big_rings_goal", "chaos_emeralds_goal", "super_emeralds_goal"):
+                    if slot_data[goal] == consts.GOAL_DEATH_EGG and zone == Zone.DEATH_EGG and self.act == 1:
+                        obj_id = 0x8000
+                    elif slot_data[goal] == consts.GOAL_DOOMSDAY and zone == Zone.DOOMSDAY:
+                        obj_id = 0x8000
+                    elif slot_data[goal] == consts.GOAL_KNUCKLES_SKY_SANCTUARY and zone == Zone.SKY_SANCTUARY and self.act == 1:
+                        obj_id = 0x8000
+
         if zone == Zone.SKY_SANCTUARY and self.act == 1:
             return (
                 loc.zone == consts.ZONE_KNUCKLES_SKY_SANCTUARY and
-                loc.obj_id == self.obj_id
+                loc.obj_id == obj_id
             )
         elif zone == Zone.SKY_SANCTUARY:
             return (
                 loc.zone == consts.ZONE_SKY_SANCTUARY and
-                loc.obj_id == self.obj_id
+                loc.obj_id == obj_id
             )
         elif zone == Zone.HIDDEN_PALACE and self.act == 0:
             # It's odd but the game uses Hidden Palace act 1 for the Lava Reef
@@ -442,34 +462,35 @@ class LocationBufferEntry:
             return (
                 loc.zone == consts.ZONE_LAVA_REEF and
                 loc.act == 3 and
-                loc.obj_id == self.obj_id
+                loc.obj_id == obj_id
             )
         elif zone == Zone.HIDDEN_PALACE and self.act == 1:
             # ...meaning act 2 is the actual Hidden Palace zone
             return (
                 loc.zone == consts.ZONE_HIDDEN_PALACE and
-                loc.obj_id == self.obj_id
+                loc.obj_id == obj_id
             )
         elif zone == Zone.DEATH_EGG_BOSS and self.act == 0:
             return (
                 loc.zone == consts.ZONE_DEATH_EGG and
                 loc.act == 2 and
-                loc.obj_id == self.obj_id
+                loc.obj_id == obj_id
             )
         elif zone == Zone.DOOMSDAY:
             return (
                 loc.zone == consts.ZONE_DOOMSDAY and
-                loc.obj_id == self.obj_id
+                loc.obj_id == obj_id
             )
 
         return (
             loc.zone == ZONE_TO_NAME.get(zone) and
             loc.act == self.act + 1 and
-            loc.obj_id == self.obj_id
+            loc.obj_id == obj_id
         )
 
-    def to_location(self, loc_set: locations.LocationSet) -> typing.Optional[locations.Location]:
-        matches = loc_set.filter_locations(self._loc_filter)
+    def to_location(self, loc_set: locations.LocationSet, slot_data: dict[str, typing.Any]) -> typing.Optional[locations.Location]:
+        matches = loc_set.filter_locations(
+            lambda loc, ts, slot_data=slot_data: self._loc_filter(loc, ts, slot_data))
         if len(matches) != 1:
             return None
         return matches[0]

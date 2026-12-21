@@ -7,6 +7,27 @@
     - character: Sonic
     - character: Tails
     - character: Knuckles
+- name: Complete - Sonic
+  zone: Hydrocity Zone
+  act: 2
+  type: char_complete
+  obj_id: 0x8000
+  requirements:
+    - character: Sonic
+- name: Complete - Tails
+  zone: Hydrocity Zone
+  act: 2
+  type: char_complete
+  obj_id: 0x8001
+  requirements:
+    - character: Tails
+- name: Complete - Knuckles
+  zone: Hydrocity Zone
+  act: 2
+  type: char_complete
+  obj_id: 0x8002
+  requirements:
+    - character: Knuckles
 - name: Big Ring 1
   zone: Hydrocity Zone
   act: 2
@@ -35,7 +56,7 @@
   zone: Hydrocity Zone
   act: 2
   type: boss
-  obj_id: 0x8001
+  obj_id: 0x8010
   requirements:
     - character: Sonic
     - character: Tails

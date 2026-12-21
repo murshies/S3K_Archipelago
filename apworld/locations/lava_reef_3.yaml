@@ -6,11 +6,25 @@
   requirements:
     - character: Sonic
     - character: Tails
+- name: Complete - Sonic
+  zone: Lava Reef Zone
+  act: 3
+  type: char_complete
+  obj_id: 0x8000
+  requirements:
+    - character: Sonic
+- name: Complete - Tails
+  zone: Lava Reef Zone
+  act: 3
+  type: char_complete
+  obj_id: 0x8001
+  requirements:
+    - character: Tails
 - name: Boss
   zone: Lava Reef Zone
   act: 3
   type: boss
-  obj_id: 0x8001
+  obj_id: 0x8010
   requirements:
     - character: Sonic
     - character: Tails

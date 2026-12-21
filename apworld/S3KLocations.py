@@ -26,21 +26,32 @@ def filter_locations(world: World, loc_set: locations.LocationSet) -> locations.
     # Each zone goal adds a "master emerald" item, and the player wins the game
     # when all master emerald pieces are collected. This means that the boss of
     # each goal zone needs to be added as a location.
+    goal_zones: list[str] = []
     if world.options.big_rings_goal.value != consts.GOAL_NONE:
-        loc_id_set.add(location_for_goal(
-            loc_set, world.options.big_rings_goal.value).location_id)
+        loc = location_for_goal(
+            loc_set, world.options.big_rings_goal.value)
+        loc_id_set.add(loc.location_id)
+        goal_zones.append(loc.zone)
     if world.options.chaos_emeralds_goal.value != consts.GOAL_NONE:
-        loc_id_set.add(location_for_goal(
-            loc_set, world.options.chaos_emeralds_goal.value).location_id)
+        loc = location_for_goal(
+            loc_set, world.options.chaos_emeralds_goal.value)
+        loc_id_set.add(loc.location_id)
+        goal_zones.append(loc.zone)
     if world.options.super_emeralds_goal.value != consts.GOAL_NONE:
-        loc_id_set.add(location_for_goal(
-            loc_set, world.options.super_emeralds_goal.value).location_id)
+        loc = location_for_goal(
+            loc_set, world.options.super_emeralds_goal.value)
+        loc_id_set.add(loc.location_id)
+        goal_zones.append(loc.zone)
 
     # Act completion locations are always enabled. This prevents the player
     # from creating a configuration with no checks in it. It also prevents
     # Knuckles' Hidden Palace Zone from having no checks.
+    act_loctype = consts.LOCTYPE_COMPLETE
+    if world.options.enable_act_completions_per_character:
+        act_loctype = consts.LOCTYPE_CHAR_COMPLETE
     locs = loc_set.filter_locations(
-        lambda loc, ts: loc.location_type == consts.LOCTYPE_COMPLETE
+        lambda loc, ts: (loc.location_type == act_loctype and
+                         loc.zone not in goal_zones)
     )
     loc_id_set.update(loc.location_id for loc in locs)
 

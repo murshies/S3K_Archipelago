@@ -22,6 +22,7 @@ EMERALDS_FOR_SUPER_HUNT: int = 14
 
 LOCTYPE_BIG_RING: str = 'big_ring'
 LOCTYPE_BOSS: str = 'boss'
+LOCTYPE_CHAR_COMPLETE: str = 'char_complete'
 LOCTYPE_COMPLETE: str = 'complete'
 LOCTYPE_EMERALD: str = 'emerald'
 LOCTYPE_FLAME_SHIELD: str = 'flame_shield'

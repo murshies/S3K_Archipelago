@@ -9,11 +9,25 @@
   requirements:
     - character: Sonic
     - character: Tails
+- name: Complete - Sonic
+  zone: Death Egg Zone
+  act: 1
+  type: char_complete
+  obj_id: 0x8000
+  requirements:
+    - character: Sonic
+- name: Complete - Tails
+  zone: Death Egg Zone
+  act: 1
+  type: char_complete
+  obj_id: 0x8001
+  requirements:
+    - character: Tails
 - name: Miniboss
   zone: Death Egg Zone
   act: 1
   type: miniboss
-  obj_id: 0x8001
+  obj_id: 0x8010
   requirements:
     - character: Sonic
     - character: Tails

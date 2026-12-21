@@ -1,5 +1,7 @@
 - name: complete
   is: []
+- name: char_complete
+  is: []
 - name: big_ring
   is: []
 - name: item_box

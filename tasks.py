@@ -56,6 +56,7 @@ def location_summary(c: Context):
         location_def_files, types, validator=jsonschema.validate)
     zone_location_order = (
         ('complete', 'Act Complete'),
+        ('char_complete', 'Per-Character Act Complete'),
         ('big_ring', 'Big Ring'),
         ('boss', 'Boss'),
         ('1_up', '1 UP'),

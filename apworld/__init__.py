@@ -182,8 +182,7 @@ class S3KWorld(World):
         S3KROM.generate_output(self, output_directory)
 
     def fill_slot_data(self) -> dict[str, typing.Any]:
-        # The client needs these to work out which zones are unlocked, and
-        # whether to enable death link.
+        # Options whose values are required by the client at runtime.
         return self.options.as_dict(
             'zone_unlocks',
             'big_rings_goal',
@@ -193,6 +192,7 @@ class S3KWorld(World):
             'death_link',
             'logic_difficulty',
             'enable_invincibility_music',
+            'enable_act_completions_per_character',
         )
 
     def hyper_state_available(self) -> bool:
