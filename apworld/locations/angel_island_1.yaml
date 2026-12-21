@@ -56,7 +56,7 @@
   zone: Angel Island Zone
   act: 1
   type: miniboss
-  obj_id: 0x8001
+  obj_id: 0x8010
   requirements:
     - character: Sonic
     - character: Tails
