@@ -11,21 +11,21 @@
   zone: Angel Island Zone
   act: 1
   type: char_complete
-  obj_id: 0x8000
+  obj_id: 0x8001
   requirements:
     - character: Sonic
 - name: Complete - Tails
   zone: Angel Island Zone
   act: 1
   type: char_complete
-  obj_id: 0x8001
+  obj_id: 0x8002
   requirements:
     - character: Tails
 - name: Complete - Knuckles
   zone: Angel Island Zone
   act: 1
   type: char_complete
-  obj_id: 0x8002
+  obj_id: 0x8003
   requirements:
     - character: Knuckles
 - name: Big Ring 1

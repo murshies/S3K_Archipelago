@@ -9,6 +9,9 @@ from . import locations
 MEM_RAM: str = "68K RAM"
 MEM_ROM: str = "ROM"
 
+import logging
+logger = logging.getLogger("Client")
+
 
 class MemObject(tuple):
     @property

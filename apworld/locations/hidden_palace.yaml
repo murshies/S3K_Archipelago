@@ -9,19 +9,19 @@
 - name: Complete - Sonic
   zone: Hidden Palace Zone
   type: char_complete
-  obj_id: 0x8000
+  obj_id: 0x8001
   requirements:
     - character: Sonic
 - name: Complete - Tails
   zone: Hidden Palace Zone
   type: char_complete
-  obj_id: 0x8001
+  obj_id: 0x8002
   requirements:
     - character: Tails
 - name: Complete - Knuckles
   zone: Hidden Palace Zone
   type: char_complete
-  obj_id: 0x8002
+  obj_id: 0x8003
   requirements:
     - character: Knuckles
 - name: Item Box 1

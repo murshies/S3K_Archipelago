@@ -2,7 +2,7 @@
 | Location Type | Count |
 |-|-|
 |Act Complete|27|
-|Per-Character Act Complete|70|
+|Per-Character Act Complete|73|
 |Big Ring|77|
 |Boss|27|
 |1 UP|49|
@@ -17,7 +17,7 @@
 |Total Item Boxes|501|
 |Special Stage Emerald|14|
 |Special Stage Perfect|14|
-|Total|730|
+|Total|733|
 # Items Per Zone
 | Zone | Location Type | Count |
 |-|-|-|
@@ -158,6 +158,7 @@
 |Lava Reef Zone|Total Item Boxes|50|
 |Lava Reef Zone|Total|71|
 |Hidden Palace Zone|Act Complete|1|
+|Hidden Palace Zone|Per-Character Act Complete|3|
 |Hidden Palace Zone|1 UP|1|
 |Hidden Palace Zone|Super Ring (10 rings)|4|
 |Hidden Palace Zone|Lightning Shield|1|
@@ -167,7 +168,7 @@
 |Hidden Palace Zone|Invincibility|1|
 |Hidden Palace Zone|Power Sneakers|1|
 |Hidden Palace Zone|Total Item Boxes|10|
-|Hidden Palace Zone|Total|11|
+|Hidden Palace Zone|Total|14|
 |Sky Sanctuary Zone|Act Complete|1|
 |Sky Sanctuary Zone|Per-Character Act Complete|2|
 |Sky Sanctuary Zone|Boss|3|
