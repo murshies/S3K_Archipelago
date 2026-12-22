@@ -442,7 +442,7 @@ class LocationBufferEntry:
                 obj_id = 0x8000
             else:
                 for goal in ("big_rings_goal", "chaos_emeralds_goal", "super_emeralds_goal"):
-                    if slot_data[goal] == consts.GOAL_DEATH_EGG and zone == Zone.DEATH_EGG and self.act == 1:
+                    if slot_data[goal] == consts.GOAL_DEATH_EGG and zone == Zone.DEATH_EGG_BOSS and self.act == 0:
                         obj_id = 0x8000
                     elif slot_data[goal] == consts.GOAL_DOOMSDAY and zone == Zone.DOOMSDAY:
                         obj_id = 0x8000

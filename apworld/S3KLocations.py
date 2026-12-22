@@ -26,22 +26,22 @@ def filter_locations(world: World, loc_set: locations.LocationSet) -> locations.
     # Each zone goal adds a "master emerald" item, and the player wins the game
     # when all master emerald pieces are collected. This means that the boss of
     # each goal zone needs to be added as a location.
-    goal_zones: list[str] = []
+    goal_zone_acts: list[tuple[str, int]] = []
     if world.options.big_rings_goal.value != consts.GOAL_NONE:
         loc = location_for_goal(
             loc_set, world.options.big_rings_goal.value)
         loc_id_set.add(loc.location_id)
-        goal_zones.append(loc.zone)
+        goal_zone_acts.append((loc.zone, loc.act))
     if world.options.chaos_emeralds_goal.value != consts.GOAL_NONE:
         loc = location_for_goal(
             loc_set, world.options.chaos_emeralds_goal.value)
         loc_id_set.add(loc.location_id)
-        goal_zones.append(loc.zone)
+        goal_zone_acts.append((loc.zone, loc.act))
     if world.options.super_emeralds_goal.value != consts.GOAL_NONE:
         loc = location_for_goal(
             loc_set, world.options.super_emeralds_goal.value)
         loc_id_set.add(loc.location_id)
-        goal_zones.append(loc.zone)
+        goal_zone_acts.append((loc.zone, loc.act))
 
     # Act completion locations are always enabled. This prevents the player
     # from creating a configuration with no checks in it. It also prevents
@@ -51,7 +51,7 @@ def filter_locations(world: World, loc_set: locations.LocationSet) -> locations.
         act_loctype = consts.LOCTYPE_CHAR_COMPLETE
     locs = loc_set.filter_locations(
         lambda loc, ts: (loc.location_type == act_loctype and
-                         loc.zone not in goal_zones)
+                         (loc.zone, loc.act) not in goal_zone_acts)
     )
     loc_id_set.update(loc.location_id for loc in locs)
 
