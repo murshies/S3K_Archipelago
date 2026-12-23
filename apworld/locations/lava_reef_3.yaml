@@ -9,14 +9,14 @@
 - name: Complete - Sonic
   zone: Lava Reef Zone
   act: 3
-  type: char_complete
+  type: char_complete_sonic
   obj_id: 0x8001
   requirements:
     - character: Sonic
 - name: Complete - Tails
   zone: Lava Reef Zone
   act: 3
-  type: char_complete
+  type: char_complete_tails
   obj_id: 0x8002
   requirements:
     - character: Tails

@@ -12,14 +12,14 @@
 - name: Complete - Sonic
   zone: Death Egg Zone
   act: 1
-  type: char_complete
+  type: char_complete_sonic
   obj_id: 0x8001
   requirements:
     - character: Sonic
 - name: Complete - Tails
   zone: Death Egg Zone
   act: 1
-  type: char_complete
+  type: char_complete_tails
   obj_id: 0x8002
   requirements:
     - character: Tails

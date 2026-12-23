@@ -10,21 +10,21 @@
 - name: Complete - Sonic
   zone: Marble Garden Zone
   act: 1
-  type: char_complete
+  type: char_complete_sonic
   obj_id: 0x8001
   requirements:
     - character: Sonic
 - name: Complete - Tails
   zone: Marble Garden Zone
   act: 1
-  type: char_complete
+  type: char_complete_tails
   obj_id: 0x8002
   requirements:
     - character: Tails
 - name: Complete - Knuckles
   zone: Marble Garden Zone
   act: 1
-  type: char_complete
+  type: char_complete_knuckles
   obj_id: 0x8003
   requirements:
     - character: Knuckles

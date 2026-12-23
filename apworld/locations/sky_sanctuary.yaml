@@ -7,13 +7,13 @@
     - character: Tails
 - name: Complete - Sonic
   zone: Sky Sanctuary Zone
-  type: char_complete
+  type: char_complete_sonic
   obj_id: 0x8001
   requirements:
     - character: Sonic
 - name: Complete - Tails
   zone: Sky Sanctuary Zone
-  type: char_complete
+  type: char_complete_tails
   obj_id: 0x8002
   requirements:
     - character: Tails
@@ -46,7 +46,7 @@
     - character: Knuckles
 - name: Complete - Knuckles
   zone: Knuckles Sky Sanctuary Zone
-  type: char_complete
+  type: char_complete_knuckles
   obj_id: 0x8003
   requirements:
     - character: Knuckles

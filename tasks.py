@@ -326,7 +326,8 @@ def poptracker_release(c: Context):
                     act == p.act and
                     ('boss' in ts.types_for(p.location_type) or
                      'complete' in ts.types_for(p.location_type) or
-                     'emerald' in ts.types_for(p.location_type))
+                     'emerald' in ts.types_for(p.location_type) or
+                     'char_complete' in ts.types_for(p.location_type))
                 )
             )
             item_box_locs = location_set.filter_locations(
@@ -385,7 +386,38 @@ def poptracker_release(c: Context):
                     rows.append(poptracker_item_id)
                 out['content']['rows'] = [rows]
                 return out
-            act_locs_layout = gen_group_layout(act_locs, 'Act')
+            def gen_act_layout():
+                row1_locs = location_set.filter_locations(
+                    lambda p, ts: (
+                        zone == p.zone and
+                        act == p.act and
+                        ('boss' in ts.types_for(p.location_type) or
+                         'complete' in ts.types_for(p.location_type) or
+                         'emerald' in ts.types_for(p.location_type))
+                    )
+                )
+                row2_locs = location_set.filter_locations(
+                    lambda p, ts: (
+                        zone == p.zone and
+                        act == p.act and
+                        ('char_complete' in ts.types_for(p.location_type))
+                    )
+                )
+                return {
+                    'type': 'group',
+                    'header': 'Act',
+                    'content': {
+                        'type': 'itemgrid',
+                        'item_margin': '2,2',
+                        'item_size': 32,
+                        'h_alignment': 'left',
+                        'rows': [
+                            [f'loc_{loc.location_id}' for loc in row1_locs],
+                            [f'loc_{loc.location_id}' for loc in row2_locs]
+                        ]
+                    }
+                }
+            act_locs_layout = gen_act_layout()
             big_rings_locs_layout = gen_group_layout(big_ring_locs, 'Big Rings')
             item_box_locs_layout = gen_group_layout(item_box_locs, 'Item Boxes')
             char_unlocks_layout = gen_character_unlocks_layout()

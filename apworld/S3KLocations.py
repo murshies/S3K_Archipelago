@@ -50,7 +50,7 @@ def filter_locations(world: World, loc_set: locations.LocationSet) -> locations.
     if world.options.enable_act_completions_per_character:
         act_loctype = consts.LOCTYPE_CHAR_COMPLETE
     locs = loc_set.filter_locations(
-        lambda loc, ts: (loc.location_type == act_loctype and
+        lambda loc, ts: (act_loctype in ts.types_for(loc.location_type) and
                          (loc.zone, loc.act) not in goal_zone_acts)
     )
     loc_id_set.update(loc.location_id for loc in locs)

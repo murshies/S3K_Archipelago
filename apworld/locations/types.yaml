@@ -2,6 +2,15 @@
   is: []
 - name: char_complete
   is: []
+- name: char_complete_sonic
+  is:
+    - char_complete
+- name: char_complete_tails
+  is:
+    - char_complete
+- name: char_complete_knuckles
+  is:
+    - char_complete
 - name: big_ring
   is: []
 - name: item_box
