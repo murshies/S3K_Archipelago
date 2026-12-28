@@ -162,7 +162,7 @@ class S3KWorld(World):
         S3KItems.create_items(self.multiworld, self, self.player, self.item_set, self.loc_set, self.starting_item)
 
     def create_item(self, item_name: str) -> S3KItems.S3KItem:
-        item = self.item_set.item_with_name(item_name)
+        item = ALL_ITEMS.item_with_name(item_name)
         classification = ItemClassification.filler
         if item.progression:
             classification |= ItemClassification.progression | ItemClassification.useful
@@ -174,6 +174,10 @@ class S3KWorld(World):
             code=item.code,
             player=self.player,
         )
+
+    def get_filler_item_name(self) -> str:
+        filler_items = ALL_ITEMS.filter_items(lambda item: item.filler)
+        return self.random.choice(filler_items).name
 
     def set_rules(self) -> None:
         S3KRules.set_rules(self.multiworld, self, self.player, self.loc_set)
