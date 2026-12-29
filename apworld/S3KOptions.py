@@ -136,6 +136,14 @@ class InvincibilityMusicEnabled(Toggle):
     default = True
 
 
+class ActCompletionsPerCharacter(Toggle):
+    """
+    When set, have one act completion check per character, instead of a single
+    check per act.
+    """
+    display_name = 'Act Completion Checks Per Character'
+
+
 class BossLocations(Toggle):
     """
     Determines whether or not defeating bosses, including minibosses, grants an
@@ -240,6 +248,7 @@ s3k_option_groups = [
         InvincibilityMusicEnabled,
     ]),
     OptionGroup('Location Options', [
+        ActCompletionsPerCharacter,
         BossLocations,
         BigRingLocations,
         SpecialStageEmeraldLocations,
@@ -271,6 +280,7 @@ class S3KOptions(PerGameCommonOptions):
 
     enable_invincibility_music: InvincibilityMusicEnabled
 
+    enable_act_completions_per_character: ActCompletionsPerCharacter
     enable_boss_locations: BossLocations
     enable_big_ring_locations: BigRingLocations
     enable_special_stage_emerald_locations: SpecialStageEmeraldLocations

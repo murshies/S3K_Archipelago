@@ -309,7 +309,7 @@ class S3KClient(BizHawkClient):
         new_location_ids: set[int] = set()
         for entry in new_entries:
             self.processed_location_keys.add(entry.key)
-            loc = entry.to_location(self.location_set(ctx))
+            loc = entry.to_location(self.location_set(ctx), ctx.slot_data)
             if loc is None:
                 logger.debug(f"Ignoring location buffer entry {entry}")
             else:

@@ -65,6 +65,8 @@ A sample player YAML file can be found in this repo, at [apworld/example.yaml](a
 - `zone_unlocks`: This determines how zones/characters can be unlocked (see the Zone Unlocks section below). This can be `all_unlocked`, `zones_and_characters`, `zones_only`, or `characters_only`.
 - `traps_enabled`: Whether or not trap items are added to the item pool (see the Traps section below for more info).
 - `trap_weight_percentage`: The percentage of junk items (shields, invincibility, etc.) that will be traps.
+- `enable_invincibility_music`: Toggles whether or not invincibility music plays when getting an invincibility item box, or when transforming into a super/hyper form.
+- `enable_act_completions_per_character`: Toggles whether or not there is a single check for completing an act, or if there is one check per character that can enter that act.
 - `enable_boss_locations`: Toggles whether or not beating a miniboss or boss grants an item.
 - `enable_big_ring_locations`: Toggles whether or not collecting a big ring grants an item.
 - `enable_special_stage_emerald_locations`: Toggles whether or not beating a special stage grants an item.
