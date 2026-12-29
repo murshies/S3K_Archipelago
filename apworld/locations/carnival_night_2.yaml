@@ -86,9 +86,8 @@
   type: big_ring
   obj_id: 686
   requirements:
-    - character: Sonic
-    - character: Tails
     - character: Knuckles
+      difficulty: hard
   poptracker:
     x: 4464
     y: 616
@@ -439,7 +438,9 @@
   obj_id: 353
   requirements:
     - character: Sonic
-    - character: Tails
+      super_state: super
+    - character: Sonic
+      difficulty: hard
     - character: Knuckles
       difficulty: hard
   poptracker:
@@ -452,7 +453,9 @@
   obj_id: 351
   requirements:
     - character: Sonic
-    - character: Tails
+      super_state: super
+    - character: Sonic
+      difficulty: hard
     - character: Knuckles
       difficulty: hard
   poptracker:
@@ -465,7 +468,9 @@
   obj_id: 347
   requirements:
     - character: Sonic
-    - character: Tails
+      super_state: super
+    - character: Sonic
+      difficulty: hard
     - character: Knuckles
       difficulty: hard
   poptracker:
