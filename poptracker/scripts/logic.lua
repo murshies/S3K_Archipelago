@@ -189,6 +189,9 @@ function can_enter_zone(zone)
 end
 
 local function requirement_met(loc, req)
+   if req.hard and not hard_logic() then
+      return false
+   end
    local mode = zone_unlocks()
    if mode == ZONE_UNLOCKS_CHARACTERS_ONLY then
       if not has(char_item(req.char)) then
@@ -213,7 +216,7 @@ local function requirement_met(loc, req)
          return false
       end
    end
-   
+
    return true
 end
 
@@ -224,17 +227,10 @@ function location_access(loc)
    if #loc.requirements == 0 or is_enabled_goal_zone(loc.zone) then
       return AccessibilityLevel.Normal
    end
-   local sequence_break = false
    for _, req in ipairs(loc.requirements) do
       if requirement_met(loc, req) then
-         if not req.hard or hard_logic() then
-            return AccessibilityLevel.Normal
-         end
-         sequence_break = true
+         return AccessibilityLevel.Normal
       end
-   end
-   if sequence_break then
-      return AccessibilityLevel.SequenceBreak
    end
    return AccessibilityLevel.None
 end

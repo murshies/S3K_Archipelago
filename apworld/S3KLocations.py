@@ -3,6 +3,7 @@ from worlds.AutoWorld import World
 
 from . import consts
 from . import locations
+from . import S3KOptions
 from .S3KUtil import location_for_goal
 
 
@@ -65,6 +66,12 @@ def filter_locations(world: World, loc_set: locations.LocationSet) -> locations.
                              loc.requirements[0].super_state == consts.SUPER_STATE_HYPER)
         )
         disallowed_id_set.update(loc.location_id for loc in locs)
+
+    # When doing standard logic, filter out all hard-mode-only checks.
+    if world.options.logic_difficulty.value == S3KOptions.LogicDifficulty.option_standard:
+        hard_mode_only_locs = loc_set.filter_locations(
+            lambda loc, ts: all(req.difficulty == 'hard' for req in loc.requirements))
+        disallowed_id_set.update(loc.location_id for loc in hard_mode_only_locs)
 
     # Item box/big ring locations
     if world.options.enable_boss_locations:
